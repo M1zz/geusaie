@@ -77,7 +77,7 @@ final class VoiceCue: ObservableObject {
         do {
             let audio = AVAudioSession.sharedInstance()
             try audio.setCategory(.playAndRecord, mode: .measurement,
-                                  options: [.duckOthers, .defaultToSpeaker, .allowBluetooth])
+                                  options: [.duckOthers, .defaultToSpeaker, .allowBluetoothHFP])
             try audio.setActive(true, options: .notifyOthersOnDeactivation)
 
             let req = SFSpeechAudioBufferRecognitionRequest()
