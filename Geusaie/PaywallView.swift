@@ -87,16 +87,10 @@ struct PaywallView: View {
     // MARK: 머리
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("그사이에 Pro")
-                .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                .foregroundStyle(Theme.ink)
-                .accessibilityAddTraits(.isHeader)
-            Text("파스타 두 접시는 언제나 무료예요. 더 많은 요리를 연 구독이나 평생으로 여세요.")
-                .font(.body)
-                .foregroundStyle(Theme.inkSoft)
-                .fixedSize(horizontal: false, vertical: true)
-        }
+        Text("파스타 두 접시는 언제나 무료예요. 더 많은 요리를 연 구독이나 평생으로 여세요.")
+            .font(.body)
+            .foregroundStyle(Theme.inkSoft)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     /// 막힌 자리에서 들어왔을 때 첫 줄. 무엇이 막혔고, 하던 것은 어떻게 되는지.

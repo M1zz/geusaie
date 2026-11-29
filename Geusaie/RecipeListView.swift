@@ -239,17 +239,12 @@ struct RecipeListView: View {
     #endif
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(spacing: 10) {
-                BrandMark().frame(height: markHeight)
-                Text("그사이에")
-                    .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                    .foregroundStyle(Theme.ink)
-                    .accessibilityAddTraits(.isHeader)
-            }
-            Text("면 삶는 그사이에 소스까지.")
-                .font(.subheadline)
-                .foregroundStyle(Theme.inkSoft)
+        HStack(spacing: 10) {
+            BrandMark().frame(height: markHeight)
+            Text("그사이에")
+                .font(.system(.largeTitle, design: .rounded, weight: .heavy))
+                .foregroundStyle(Theme.ink)
+                .accessibilityAddTraits(.isHeader)
         }
         .padding(.bottom, 4)
     }

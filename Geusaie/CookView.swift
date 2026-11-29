@@ -578,9 +578,6 @@ struct NowStrip: View {
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                Text("아래 요리 시작을 누르면 냄비 시계가 돕니다")
-                    .font(lineFont)
-                    .foregroundStyle(Theme.inkSoft)
             } else if session.phase == .done {
                 header("지금 할 일")
                 Text("완성됐어요 🍴 접시에 담으세요")
