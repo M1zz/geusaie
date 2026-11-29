@@ -92,8 +92,6 @@ struct SettingsView: View {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
-        } header: {
-            Text("구독 관리")
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)

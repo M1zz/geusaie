@@ -115,7 +115,6 @@ struct RecipeListView: View {
                             card(recipe, selecting: selecting)
                         }
                     }
-                    footNote
                 }
                 .padding(16)
                 // 아이패드에서 카드가 화면 끝까지 늘어나지 않게
@@ -141,21 +140,11 @@ struct RecipeListView: View {
     }
 
     private func packHeader(_ pack: RecipePack) -> some View {
-        HStack(spacing: 8) {
-            Text(String(localized: "\(pack.name) 팩"))
-                .font(.title3.weight(.heavy))
-                .foregroundStyle(Theme.ink)
-                .accessibilityAddTraits(.isHeader)
-            if !purchases.isPro {
-                Text(verbatim: "Pro")
-                    .font(.body.weight(.bold))
-                    .foregroundStyle(Theme.terracotta)
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 2)
-                    .background(Theme.terracotta.opacity(0.12), in: Capsule())
-            }
-        }
-        .padding(.top, 8)
+        Text(String(localized: "\(pack.name) 팩"))
+            .font(.title3.weight(.heavy))
+            .foregroundStyle(Theme.ink)
+            .accessibilityAddTraits(.isHeader)
+            .padding(.top, 8)
     }
 
     @ViewBuilder private var previewPane: some View {
@@ -249,12 +238,6 @@ struct RecipeListView: View {
         .padding(.bottom, 4)
     }
 
-    private var footNote: some View {
-        Text("냄비가 다 되면 알려 드려요.")
-            .font(.caption)
-            .foregroundStyle(Theme.inkSoft)
-            .padding(.top, 4)
-    }
 }
 
 // MARK: - 레시피 카드 — 고를 때 필요한 것만
