@@ -1224,7 +1224,7 @@ struct GanttTimeline: View {
             // 시간 축이라 아랍어에서도 왼쪽(시작)에서 오른쪽으로 흐른다. 뒤집으면 막대 · 지금 선 · 눈금이 서로 어긋났다
             .environment(\.layoutDirection, .leftToRight)
             .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { viewport = $0 }
-            // 막대 그림은 눈으로 보는 것 — 같은 내용을 바로 아래 체크리스트가 순서대로 읽어 준다
+            // 막대 그림은 눈으로 보는 것 — VoiceOver 에서는 같은 내용을 바로 아래 체크리스트(StepChecklist)가 순서대로 읽어 준다
             .accessibilityHidden(true)
         }
         .padding(16)
@@ -1374,53 +1374,59 @@ struct StepBar: View {
 }
 
 // MARK: - 체크리스트 (시간축을 못 볼 때 대비한 텍스트 뷰)
+//
+// 눈으로는 타임라인이 같은 순서를 이미 보여 주므로, VoiceOver 를 켰을 때만 그린다
+// (타임라인 막대 그림은 VoiceOver 에서 숨겨져 있다).
 
 struct StepChecklist: View {
     let recipe: Recipe
     @ObservedObject var session: CookSession
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOverOn
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            let plan = session.plan
-            ForEach(Array(recipe.steps.sorted { plan.start($0) < plan.start($1) }.enumerated()),
-                    id: \.element.id) { idx, step in
-                let status = session.status(of: step)
-                HStack(spacing: 10) {
-                    Image(systemName: status == .done ? "checkmark.circle.fill"
-                          : (status == .active ? "circle.dotted.circle" : "circle"))
-                        .font(.body)
-                        .foregroundStyle(status == .done ? Theme.green
-                                         : (status == .active ? recipe.color(for: step.lane)
-                                            : Theme.inkSoft.opacity(0.5)))
-                    Text("\(step.emoji) \(step.name)")
-                        .font(.subheadline.weight(status == .active ? .bold : .regular))
-                        .foregroundStyle(status == .upcoming ? Theme.inkSoft : Theme.ink)
-                        .strikethrough(status == .done, color: Theme.inkSoft)
-                    Spacer()
-                    if step.deadline {
-                        Text("못 미룸")
-                            .font(.caption2.weight(.bold))
-                            .foregroundStyle(Theme.terracotta)
+        if voiceOverOn {
+            VStack(alignment: .leading, spacing: 0) {
+                let plan = session.plan
+                ForEach(Array(recipe.steps.sorted { plan.start($0) < plan.start($1) }.enumerated()),
+                        id: \.element.id) { idx, step in
+                    let status = session.status(of: step)
+                    HStack(spacing: 10) {
+                        Image(systemName: status == .done ? "checkmark.circle.fill"
+                              : (status == .active ? "circle.dotted.circle" : "circle"))
+                            .font(.body)
+                            .foregroundStyle(status == .done ? Theme.green
+                                             : (status == .active ? recipe.color(for: step.lane)
+                                                : Theme.inkSoft.opacity(0.5)))
+                        Text("\(step.emoji) \(step.name)")
+                            .font(.subheadline.weight(status == .active ? .bold : .regular))
+                            .foregroundStyle(status == .upcoming ? Theme.inkSoft : Theme.ink)
+                            .strikethrough(status == .done, color: Theme.inkSoft)
+                        Spacer()
+                        if step.deadline {
+                            Text("못 미룸")
+                                .font(.caption2.weight(.bold))
+                                .foregroundStyle(Theme.terracotta)
+                        }
+                    }
+                    .padding(.vertical, 9)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(step.deadline ? String(localized: "\(step.name), 못 미룸") : step.name)
+                    .accessibilityValue(status == .done ? String(localized: "끝남") : (status == .active ? String(localized: "지금") : String(localized: "아직")))
+                    if idx < recipe.steps.count - 1 {
+                        Divider().overlay(Theme.cardBorder)
                     }
                 }
-                .padding(.vertical, 9)
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel(step.deadline ? String(localized: "\(step.name), 못 미룸") : step.name)
-                .accessibilityValue(status == .done ? String(localized: "끝남") : (status == .active ? String(localized: "지금") : String(localized: "아직")))
-                if idx < recipe.steps.count - 1 {
-                    Divider().overlay(Theme.cardBorder)
-                }
             }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 4)
+            .background(
+                RoundedRectangle(cornerRadius: 22, style: .continuous)
+                    .fill(Theme.card)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 22, style: .continuous)
+                            .stroke(Theme.cardBorder, lineWidth: 1)
+                    )
+            )
         }
-        .padding(.horizontal, 16)
-        .padding(.vertical, 4)
-        .background(
-            RoundedRectangle(cornerRadius: 22, style: .continuous)
-                .fill(Theme.card)
-                .overlay(
-                    RoundedRectangle(cornerRadius: 22, style: .continuous)
-                        .stroke(Theme.cardBorder, lineWidth: 1)
-                )
-        )
     }
 }
