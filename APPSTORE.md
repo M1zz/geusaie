@@ -89,7 +89,7 @@ Two pots, perfectly in sync
 
 ### 키워드
 
-aglio,olio,carbonara,al dente,egg timer,noodle,italian,beginner,timers,hands-free,stove,boil,sauce
+aglio,olio,carbonara,al dente,noodle,italian,beginner,hands-free,stove,boil,sauce,egg,spaghetti
 
 ### 프로모션 텍스트
 
@@ -239,7 +239,7 @@ Geusaie：パスタ調理タイマー
 
 ### 키워드
 
-同時調理,アーリオオーリオ,カルボナーラ,スパゲッティ,ゆで時間,同時進行,茹で時間,パスタタイマー,パスタレシピ,ナポリタン,料理タイマー,イタリアン,複数タイマー,料理初心者,タイマーアプリ,手順
+同時調理,アーリオオーリオ,カルボナーラ,スパゲッティ,ゆで時間,同時進行,茹で時間,ナポリタン,料理タイマー,イタリアン,複数タイマー,料理初心者,タイマーアプリ,手順,キッチン,レシピ,夕飯
 
 ### 프로모션 텍스트
 
@@ -389,7 +389,7 @@ Geusaie：義大利麵烹飪計時器
 
 ### 키워드
 
-廚房計時,食譜,做菜,烹飪步驟,同時烹飪,蒜香義大利麵,培根蛋麵,番茄奶油,晚餐,免持,語音,醬汁,煮麵,多重計時,倒數,家常菜,新手下廚,語音控制,煮麵計時,調味,兩鍋同做
+廚房計時,食譜,做菜,烹飪步驟,同時烹飪,蒜香義大利麵,培根蛋麵,番茄奶油,晚餐,免持,語音,醬汁,煮麵,多重計時,倒數,家常菜,新手下廚,語音控制,煮麵計時,調味,兩鍋同做,義式料理,定時器,義麵
 
 ### 프로모션 텍스트
 
@@ -539,7 +539,7 @@ Dos ollas sin perder el hilo
 
 ### 키워드
 
-cocina,recetas,pasos,cronómetro,carbonara,espagueti,cena,salsa,hervir,voz,alarma,aglio,olio
+cocina,recetas,pasos,cronómetro,carbonara,espagueti,cena,salsa,hervir,voz,alarma,aglio,olio,fideos
 
 ### 프로모션 텍스트
 
@@ -1214,7 +1214,7 @@ Geusaie: χρονόμετρο ζυμαρικών
 
 ### 키워드
 
-κουζίνα,συνταγές,βήματα,αντίστροφη,μέτρηση,καρμπονάρα,σπαγγέτι,δείπνο,σάλτσα,βράσιμο,φωνή
+κουζίνα,συνταγές,βήματα,αντίστροφη,μέτρηση,καρμπονάρα,σπαγγέτι,δείπνο,σάλτσα,βράσιμο,φωνή,μαγείρεμα
 
 ### 프로모션 텍스트
 
@@ -1364,7 +1364,7 @@ Dua panci tanpa repot
 
 ### 키워드
 
-dapur,resep,langkah,stopwatch,hitung,mundur,carbonara,spageti,makan,malam,saus,rebus,suara
+dapur,resep,langkah,stopwatch,hitung,mundur,carbonara,spageti,makan,malam,saus,rebus,suara,alarm
 
 ### 프로모션 텍스트
 
@@ -1664,7 +1664,7 @@ Två grytor under kontroll
 
 ### 키워드
 
-kök,recept,steg,stoppur,nedräkning,carbonara,spaghetti,middag,sås,kokning,röst,alarm,aglio
+kök,recept,steg,stoppur,nedräkning,carbonara,spaghetti,middag,sås,kokning,röst,alarm,aglio,spagetti
 
 ### 프로모션 텍스트
 
@@ -1739,7 +1739,7 @@ Geusaie: makarna zamanlayıcı
 
 ### 키워드
 
-mutfak,tarifler,adımlar,kronometre,sayaç,carbonara,spagetti,akşam,sos,haşlama,ses,alarm,aglio
+mutfak,tarifler,adımlar,kronometre,sayaç,carbonara,spagetti,akşam,sos,haşlama,ses,alarm,aglio,yemek
 
 ### 프로모션 텍스트
 
