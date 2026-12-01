@@ -42,8 +42,9 @@ enum Theme {
     static let cardBorder = Color.adaptive(0xE3E3E8, dark: 0x38383A, lightHC: 0x8E8E93, darkHC: 0x8E8E93)
     static let ink        = Color.adaptive(0x1C1C1E, dark: 0xF2F2F7)   // 본문
     static let inkSoft    = Color.adaptive(0x6C6C70, dark: 0xA1A1A6, lightHC: 0x48484A, darkHC: 0xC7C7CC)   // 보조 텍스트
-    /// 아이콘의 큰 링. 밝은 화면에서는 흰 글자가 얹히고 글자로도 쓰여서 한 단계 눌렀다.
-    static let terracotta = Color.adaptive(0xEB4A2D, dark: 0xFF5A3C, lightHC: 0xB8321A, darkHC: 0xFF8F78)   // 포인트
+    /// 아이콘의 큰 링. 밝은 화면에서는 흰 글자가 얹히고 글자로도 쓰여서 한 단계 눌렀다
+    /// (흰 글자 5.1:1, 바탕 위 글자 4.7:1). 대비 증가는 흰 글자 7.4:1.
+    static let terracotta = Color.adaptive(0xC93A20, dark: 0xFF5A3C, lightHC: 0xA02A14, darkHC: 0xFF8F78)   // 포인트
     /// 아이콘의 작은 링. 채우는 데만 쓴다 — 흰 바탕에서 글자로는 안 읽힌다(→ mustardInk).
     static let mustard    = Color.adaptive(0xF5B01A, dark: 0xFFC43A, lightHC: 0x8A5E00, darkHC: 0xFFD873)
     /// 노랑을 글자로 쓸 때
