@@ -1,5 +1,207 @@
 # 그사이에 릴리즈 노트
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+겹치는 안내를 덜어 화면이 더 깔끔해졌어요
+밝은 화면에서 글자가 더 또렷하게 보여요
+의견 보내는 창이 더 간단해졌어요
+주간 월간 연간 구독으로도 쓸 수 있어요
+보낸 의견이 채택되면 감사 선물을 드려요
+
+### App Store (English)
+
+Cleaner screens with less repeated text
+Text is easier to read in light mode
+A simpler way to send us feedback
+New weekly, monthly and yearly plans
+Get a thank-you gift when we use your idea
+
+### App Store (en-GB)
+
+Cleaner screens with less repeated text
+Text is easier to read in light mode
+A simpler way to send us feedback
+New weekly, monthly and yearly plans
+Get a thank-you gift when we use your idea
+
+### 앱스토어 (日本語)
+
+重なる案内を減らして画面がすっきりしました
+明るい画面で文字が読みやすくなりました
+ご意見の送信がもっと簡単になりました
+週ごと、月ごと、年ごとのプランが登場
+ご意見が採用されるとお礼のギフトを贈ります
+
+### 앱스토어 (중국어 간체 zh-Hans)
+
+减少重复提示，界面更清爽
+浅色模式下文字更清晰
+反馈意见更简单了
+新增周付、月付和年付方案
+建议被采纳后会收到感谢礼物
+
+### 앱스토어 (중국어 번체 zh-Hant)
+
+減少重複提示，畫面更清爽
+淺色模式下文字更清楚
+回饋意見更簡單了
+新增週繳、月繳和年繳方案
+建議被採納後會收到感謝禮物
+
+### 앱스토어 (러시아어 ru)
+
+Экраны стали чище, меньше повторов
+В светлой теме текст читается легче
+Отправить отзыв стало проще
+Новые планы на неделю, месяц и год
+За принятую идею вы получите подарок
+
+### 앱스토어 (스페인어 es)
+
+Pantallas más limpias, sin textos repetidos
+El texto se lee mejor en modo claro
+Enviar tu opinión es más sencillo
+Nuevos planes semanal, mensual y anual
+Recibe un regalo si usamos tu idea
+
+### 앱스토어 (독일어 de)
+
+Aufgeräumtere Ansichten ohne Doppeltes
+Text ist im hellen Modus besser lesbar
+Feedback senden ist jetzt einfacher
+Neue Wochen-, Monats- und Jahresabos
+Ein Dankeschön, wenn wir deine Idee nutzen
+
+### 앱스토어 (프랑스어 fr)
+
+Des écrans plus épurés, sans répétitions
+Texte plus lisible en mode clair
+Donner son avis est plus simple
+Nouvelles formules semaine, mois et année
+Un cadeau si nous retenons votre idée
+
+### 앱스토어 (이탈리아어 it)
+
+Schermate più pulite, senza ripetizioni
+Testo più leggibile in modalità chiara
+Inviare un parere è più semplice
+Nuovi piani settimanale, mensile e annuale
+Un regalo se usiamo la tua idea
+
+### 앱스토어 (포르투갈어 pt-BR)
+
+Telas mais limpas, sem textos repetidos
+Texto mais legível no modo claro
+Ficou mais simples enviar sua opinião
+Novos planos semanal, mensal e anual
+Ganhe um presente se usarmos sua ideia
+
+### 앱스토어 (태국어 th)
+
+หน้าจอสะอาดตาขึ้น ลดข้อความซ้ำ
+อ่านตัวอักษรในโหมดสว่างได้ชัดขึ้น
+ส่งความคิดเห็นได้ง่ายขึ้น
+มีแพ็กเกจรายสัปดาห์ รายเดือน และรายปี
+รับของขวัญเมื่อเรานำไอเดียของคุณไปใช้
+
+### 앱스토어 (베트남어 vi)
+
+Màn hình gọn hơn, bớt nội dung lặp
+Chữ dễ đọc hơn ở chế độ sáng
+Gửi góp ý đơn giản hơn
+Thêm gói tuần, tháng và năm
+Nhận quà khi ý tưởng của bạn được dùng
+
+### 앱스토어 (체코어 cs)
+
+Přehlednější obrazovky bez opakování
+Text je ve světlém režimu čitelnější
+Poslat názor je teď jednodušší
+Nové týdenní, měsíční a roční tarify
+Dárek, když využijeme váš nápad
+
+### 앱스토어 (덴마크어 da)
+
+Renere skærme uden gentagelser
+Teksten er lettere at læse i lys tilstand
+Det er nemmere at sende feedback
+Nye uge-, måneds- og årsabonnementer
+Få en gave, når vi bruger din idé
+
+### 앱스토어 (그리스어 el)
+
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Το κείμενο διαβάζεται πιο εύκολα στο φως
+Πιο απλή αποστολή σχολίων
+Νέα πλάνα ανά εβδομάδα, μήνα και έτος
+Δώρο αν χρησιμοποιήσουμε την ιδέα σας
+
+### 앱스토어 (핀란드어 fi)
+
+Selkeämmät näkymät ilman toistoa
+Teksti erottuu paremmin vaaleassa tilassa
+Palautteen lähettäminen on helpompaa
+Uudet viikko-, kuukausi- ja vuositilaukset
+Saat lahjan, kun käytämme ideaasi
+
+### 앱스토어 (인도네시아어 id)
+
+Layar lebih rapi tanpa teks berulang
+Teks lebih mudah dibaca di mode terang
+Mengirim masukan jadi lebih mudah
+Paket mingguan, bulanan, dan tahunan baru
+Dapat hadiah jika idemu kami pakai
+
+### 앱스토어 (노르웨이어 nb)
+
+Ryddigere skjermer uten gjentakelser
+Teksten er lettere å lese i lys modus
+Det er enklere å sende tilbakemelding
+Nye uke-, måneds- og årsabonnementer
+Få en gave når vi bruker ideen din
+
+### 앱스토어 (네덜란드어 nl)
+
+Rustigere schermen zonder herhaling
+Tekst is beter leesbaar in lichte modus
+Feedback sturen is eenvoudiger
+Nieuwe week-, maand- en jaarabonnementen
+Krijg een cadeau als we je idee gebruiken
+
+### 앱스토어 (폴란드어 pl)
+
+Czytelniejsze ekrany bez powtórzeń
+Tekst jest wyraźniejszy w jasnym trybie
+Łatwiej wysłać opinię
+Nowe plany: tydzień, miesiąc i rok
+Prezent, gdy wykorzystamy Twój pomysł
+
+### 앱스토어 (스웨덴어 sv)
+
+Renare skärmar utan upprepningar
+Texten är lättare att läsa i ljust läge
+Det är enklare att skicka synpunkter
+Nya vecko-, månads- och årsplaner
+Få en gåva när vi använder din idé
+
+### 앱스토어 (터키어 tr)
+
+Tekrarsız, daha sade ekranlar
+Açık modda yazılar daha rahat okunuyor
+Görüş göndermek artık daha kolay
+Yeni haftalık, aylık ve yıllık planlar
+Fikrini kullanırsak hediye kazan
+
+### 앱스토어 (아랍어 ar)
+
+شاشات أنظف دون تكرار
+النص أوضح في الوضع الفاتح
+إرسال رأيك صار أسهل
+خطط جديدة أسبوعية وشهرية وسنوية
+هدية شكر إذا استخدمنا فكرتك
+
 ## 1.1.3
 
 ### 앱스토어 (한국어)
