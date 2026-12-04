@@ -186,7 +186,7 @@ Det är enklare att skicka synpunkter
 Nya vecko-, månads- och årsplaner
 Få en gåva när vi använder din idé
 
-### 앱스토어 (터키어 tr)
+### 앱스토어 (Türkçe)
 
 Tekrarsız, daha sade ekranlar
 Açık modda yazılar daha rahat okunuyor
