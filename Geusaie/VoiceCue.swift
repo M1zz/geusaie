@@ -87,8 +87,18 @@ final class VoiceCue: ObservableObject {
 
             let input = engine.inputNode
             input.removeTap(onBus: 0)
-            input.installTap(onBus: 0, bufferSize: 1024,
-                             format: input.outputFormat(forBus: 0)) { buffer, _ in
+            // 마이크가 없거나(0 Hz · 0채널) 경로가 바뀌어 하드웨어와 형식이 어긋나면 installTap 이
+            // ObjC 예외로 앱을 죽인다 — 그때는 듣지 않는다.
+            let format = input.outputFormat(forBus: 0)
+            let hardware = input.inputFormat(forBus: 0)
+            guard format.sampleRate > 0, format.channelCount > 0,
+                  hardware.sampleRate > 0, hardware.channelCount > 0,
+                  format.sampleRate == hardware.sampleRate else {
+                stop()
+                state = .unavailable
+                return
+            }
+            input.installTap(onBus: 0, bufferSize: 1024, format: format) { buffer, _ in
                 req.append(buffer)
             }
             engine.prepare()
