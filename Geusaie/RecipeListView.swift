@@ -5,7 +5,7 @@ import LeeoKit
 // MARK: - 홈: 무엇을 만들지 고른다 → 병렬 타임라인이 펼쳐진다
 
 struct RecipeListView: View {
-    @StateObject private var session = CookSession()
+    @StateObject private var session = CookSession.home
     @ObservedObject private var router = RecipeRouter.shared
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
     @State private var showOnboarding = false

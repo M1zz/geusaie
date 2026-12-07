@@ -19,6 +19,9 @@ import LeeoKit
 
 @MainActor
 final class CookSession: ObservableObject {
+    /// 홈 화면의 진짜 세션 — Siri 가 앱을 열지 않고 시작하거나 남은 시간을 물을 때도 같은 것을 쓴다 (→ GeusaieShortcuts)
+    static let home = CookSession()
+
     @Published private(set) var recipe: Recipe?
     @Published private(set) var phase: Phase = .idle
     @Published var now: Date = Date()

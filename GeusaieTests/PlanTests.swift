@@ -176,3 +176,35 @@ final class HelperTests: XCTestCase {
         XCTAssertEqual(VoiceCue.speechLocale(for: "en-GB"), "en-GB")
     }
 }
+
+// Siri 가 말하는 남은 분 · Siri 로 고르는 요리
+final class SiriCookTests: XCTestCase {
+
+    /// 30초가 남아도 "0분"이라고 하지 않는다 — 올림한다
+    func testMinutesRoundUp() {
+        XCTAssertEqual(CookSession.minutes(0), 0)
+        XCTAssertEqual(CookSession.minutes(30), 1)
+        XCTAssertEqual(CookSession.minutes(60), 1)
+        XCTAssertEqual(CookSession.minutes(61), 2)
+        XCTAssertEqual(CookSession.minutes(-5), 0)
+    }
+
+    /// Siri 로 고르는 요리는 모두 실제 레시피다 (없으면 "시작"이 아무 일도 하지 않는다)
+    func testEveryRecipeChoiceExists() {
+        for choice in [RecipeChoice.aglioOlio, .tomatoCream, .kimchiStew, .doenjangStew] {
+            XCTAssertNotNil(RecipeDB.all.first { $0.id == choice.rawValue }, choice.rawValue)
+        }
+    }
+
+    /// 시작하자마자 Siri 가 말하는 "먼저 할 일"이 있고, 남은 분은 시간표 전체와 같다
+    @MainActor
+    func testStartedSessionHasFirstStepAndFullTime() throws {
+        let recipe = try XCTUnwrap(RecipeDB.all.first)
+        let session = CookSession()
+        session.prepare(recipe)
+        session.begin()
+        defer { session.reset() }
+        XCTAssertNotNil(session.activeHandsSteps.first ?? session.firstStep)
+        XCTAssertEqual(session.minutesLeft, CookSession.minutes(session.plan.total))
+    }
+}

@@ -1,5 +1,6 @@
 import AppIntents
 import Combine
+import LeeoKit
 
 // MARK: - 단축어 · Siri — "그사이에에서 알리오 올리오 만들기"
 //
@@ -53,8 +54,136 @@ struct OpenRecipeIntent: AppIntent {
     }
 }
 
+// MARK: - 앱을 열지 않고 — "그사이에 알리오 올리오 시작" · "그사이에 남은 시간"
+//
+// 홈 화면과 같은 세션(CookSession.home)을 돌린다. 앱을 열면 그 요리가 그대로 이어진다.
+// 냄비 알림 · 워치도 앱에서 시작한 것과 똑같이 걸린다.
+
+/// Siri 가 읽어 주는 실패 이유
+enum CookIntentError: Error, CustomLocalizedStringResourceConvertible {
+    case needsPro
+    case packLocked(String)
+    case busy(String)
+    case notCooking
+
+    var localizedStringResource: LocalizedStringResource {
+        switch self {
+        case .needsPro: "Siri로 요리를 시작하고 묻는 건 그사이에 Pro에서 할 수 있어요."
+        case .packLocked(let name): "\(name)은 레시피 팩 요리예요. 그사이에 Pro에서 열 수 있어요."
+        case .busy(let name): "지금 \(name)을 요리하고 있어요. 끝낸 뒤에 시작해 주세요."
+        case .notCooking: "지금 요리하고 있지 않아요."
+        }
+    }
+}
+
+extension CookSession {
+    /// Siri 가 말하는 분 — 남은 초를 올림한다 (30초 남았으면 1분)
+    nonisolated static func minutes(_ seconds: Int) -> Int { max(0, (seconds + 59) / 60) }
+
+    /// 다 될 때까지 남은 분
+    var minutesLeft: Int { Self.minutes(plan.total - elapsed) }
+}
+
+struct StartCookIntent: AppIntent {
+    static var title: LocalizedStringResource = "요리 시작"
+    static var description = IntentDescription("앱을 열지 않고 고른 요리의 타이머를 시작해요. 먼저 할 일을 알려 주고, 다 되는 시각을 돌려줘요.")
+    static var openAppWhenRun = false
+
+    @Parameter(title: "요리", description: "시작할 요리")
+    var recipe: RecipeChoice
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$recipe) 시작")
+    }
+
+    init() {}
+
+    init(recipe: RecipeChoice) {
+        self.recipe = recipe
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<Date> & ProvidesDialog {
+        guard let dish = RecipeDB.all.first(where: { $0.id == recipe.rawValue }) else { throw CookIntentError.notCooking }
+        let purchases = Purchases.shared
+        await purchases.refreshEntitlements()
+        guard purchases.allows(.siri) else { throw CookIntentError.needsPro }
+        guard purchases.allows(dish) else { throw CookIntentError.packLocked(dish.name) }
+
+        let session = CookSession.home
+        if session.isActive || session.phase.isPaused {
+            guard session.recipe == dish else { throw CookIntentError.busy(session.recipe?.name ?? dish.name) }
+            let finish = Date().addingTimeInterval(TimeInterval(session.minutesLeft * 60))
+            let minutes = session.minutesLeft
+            return .result(value: finish, dialog: "이미 \(dish.name)을 요리하고 있어요. \(minutes)분 남았어요.")
+        }
+        session.prepare(dish)
+        session.begin()
+        // 워치 · 알림의 [다음 단계]가 이 세션을 넘긴다 (화면이 없어도)
+        session.mirrorsToWatch = true
+        CookRemote.shared.session = session
+        LeeoAnalyticsCenter.track(.custom(name: "cook_started_siri", parameters: [:]))
+
+        let finish = Date().addingTimeInterval(TimeInterval(session.plan.total))
+        let minutes = session.minutesLeft
+        let first = session.activeHandsSteps.first?.name ?? session.firstStep?.name ?? ""
+        return .result(value: finish, dialog: "\(dish.name) 시작했어요. 먼저 \(first). 다 되기까지 \(minutes)분이에요.")
+    }
+}
+
+struct CookTimeLeftIntent: AppIntent {
+    static var title: LocalizedStringResource = "남은 시간"
+    static var description = IntentDescription("요리가 다 되기까지 몇 분 남았는지와 지금 할 일을 알려 줘요. 남은 분을 돌려줘요.")
+    static var openAppWhenRun = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<Int> & ProvidesDialog {
+        let purchases = Purchases.shared
+        await purchases.refreshEntitlements()
+        guard purchases.allows(.siri) else { throw CookIntentError.needsPro }
+        let session = CookSession.home
+        guard session.isActive || session.phase.isPaused, session.recipe != nil else { throw CookIntentError.notCooking }
+        let minutes = session.minutesLeft
+        // 냄비가 돌고 있으면 가장 먼저 끝나는 냄비를 함께 말한다
+        if let pot = session.runningCooks.min(by: { session.countdown(for: $0) < session.countdown(for: $1) }) {
+            let potMinutes = CookSession.minutes(session.countdown(for: pot))
+            return .result(value: minutes, dialog: "다 되기까지 \(minutes)분 남았어요. \(pot.name)은 \(potMinutes)분 뒤에 끝나요.")
+        }
+        if let now = session.activeHandsSteps.first {
+            return .result(value: minutes, dialog: "다 되기까지 \(minutes)분 남았어요. 지금 할 일은 \(now.name)예요.")
+        }
+        return .result(value: minutes, dialog: "다 되기까지 \(minutes)분 남았어요.")
+    }
+}
+
+extension CookSession.Phase {
+    var isPaused: Bool {
+        if case .paused = self { return true }
+        return false
+    }
+}
+
 struct GeusaieShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
+        AppShortcut(
+            intent: StartCookIntent(),
+            phrases: [
+                "\(.applicationName) \(\.$recipe) 시작",
+                "\(.applicationName)로 \(\.$recipe) 타이머 시작",
+                "\(.applicationName) 요리 시작",
+            ],
+            shortTitle: "요리 시작",
+            systemImageName: "timer"
+        )
+        AppShortcut(
+            intent: CookTimeLeftIntent(),
+            phrases: [
+                "\(.applicationName) 남은 시간",
+                "\(.applicationName) 몇 분 남았어",
+            ],
+            shortTitle: "남은 시간",
+            systemImageName: "hourglass"
+        )
         AppShortcut(
             intent: OpenRecipeIntent(),
             phrases: [
