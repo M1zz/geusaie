@@ -119,7 +119,6 @@ struct WatchCookView: View {
                 .foregroundStyle(.secondary)
         }
         .padding(.horizontal, 4)
-        .navigationTitle("그사이에")
     }
 }
 

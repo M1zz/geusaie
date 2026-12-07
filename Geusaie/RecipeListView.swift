@@ -230,10 +230,6 @@ struct RecipeListView: View {
     private var header: some View {
         HStack(spacing: 10) {
             BrandMark().frame(height: markHeight)
-            Text("그사이에")
-                .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                .foregroundStyle(Theme.ink)
-                .accessibilityAddTraits(.isHeader)
         }
         .padding(.bottom, 4)
     }
