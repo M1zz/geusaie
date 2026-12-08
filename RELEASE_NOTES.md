@@ -6,7 +6,7 @@
 
 겹치는 안내를 덜어 화면이 더 깔끔해졌어요
 밝은 화면에서 글자가 더 또렷하게 보여요
-의견 보내는 창이 더 간단해졌어요
+Siri에게 요리 시작과 남은 시간을 말해 보세요
 주간 월간 연간 구독으로도 쓸 수 있어요
 보낸 의견이 채택되면 감사 선물을 드려요
 
@@ -14,7 +14,7 @@
 
 Cleaner screens with less repeated text
 Text is easier to read in light mode
-A simpler way to send us feedback
+Ask Siri to start cooking or check time
 New weekly, monthly and yearly plans
 Get a thank-you gift when we use your idea
 
@@ -22,7 +22,7 @@ Get a thank-you gift when we use your idea
 
 Cleaner screens with less repeated text
 Text is easier to read in light mode
-A simpler way to send us feedback
+Ask Siri to start cooking or check time
 New weekly, monthly and yearly plans
 Get a thank-you gift when we use your idea
 
@@ -30,7 +30,7 @@ Get a thank-you gift when we use your idea
 
 重なる案内を減らして画面がすっきりしました
 明るい画面で文字が読みやすくなりました
-ご意見の送信がもっと簡単になりました
+Siriで調理開始や残り時間の確認ができます
 週ごと、月ごと、年ごとのプランが登場
 ご意見が採用されるとお礼のギフトを贈ります
 
@@ -38,7 +38,7 @@ Get a thank-you gift when we use your idea
 
 减少重复提示，界面更清爽
 浅色模式下文字更清晰
-反馈意见更简单了
+可以让 Siri 开始烹饪或查询剩余时间
 新增周付、月付和年付方案
 建议被采纳后会收到感谢礼物
 
@@ -46,7 +46,7 @@ Get a thank-you gift when we use your idea
 
 減少重複提示，畫面更清爽
 淺色模式下文字更清楚
-回饋意見更簡單了
+可以請 Siri 開始料理或查詢剩餘時間
 新增週繳、月繳和年繳方案
 建議被採納後會收到感謝禮物
 
@@ -54,7 +54,7 @@ Get a thank-you gift when we use your idea
 
 Экраны стали чище, меньше повторов
 В светлой теме текст читается легче
-Отправить отзыв стало проще
+Siri запустит готовку и скажет время
 Новые планы на неделю, месяц и год
 За принятую идею вы получите подарок
 
@@ -62,7 +62,7 @@ Get a thank-you gift when we use your idea
 
 Pantallas más limpias, sin textos repetidos
 El texto se lee mejor en modo claro
-Enviar tu opinión es más sencillo
+Pide a Siri empezar o el tiempo restante
 Nuevos planes semanal, mensual y anual
 Recibe un regalo si usamos tu idea
 
@@ -70,7 +70,7 @@ Recibe un regalo si usamos tu idea
 
 Aufgeräumtere Ansichten ohne Doppeltes
 Text ist im hellen Modus besser lesbar
-Feedback senden ist jetzt einfacher
+Per Siri starten und Restzeit erfragen
 Neue Wochen-, Monats- und Jahresabos
 Ein Dankeschön, wenn wir deine Idee nutzen
 
@@ -78,7 +78,7 @@ Ein Dankeschön, wenn wir deine Idee nutzen
 
 Des écrans plus épurés, sans répétitions
 Texte plus lisible en mode clair
-Donner son avis est plus simple
+Siri lance la cuisson et donne le temps
 Nouvelles formules semaine, mois et année
 Un cadeau si nous retenons votre idée
 
@@ -86,7 +86,7 @@ Un cadeau si nous retenons votre idée
 
 Schermate più pulite, senza ripetizioni
 Testo più leggibile in modalità chiara
-Inviare un parere è più semplice
+Chiedi a Siri di avviare la cottura
 Nuovi piani settimanale, mensile e annuale
 Un regalo se usiamo la tua idea
 
@@ -94,7 +94,7 @@ Un regalo se usiamo la tua idea
 
 Telas mais limpas, sem textos repetidos
 Texto mais legível no modo claro
-Ficou mais simples enviar sua opinião
+Peça à Siri para iniciar ou ver o tempo
 Novos planos semanal, mensal e anual
 Ganhe um presente se usarmos sua ideia
 
@@ -102,7 +102,7 @@ Ganhe um presente se usarmos sua ideia
 
 หน้าจอสะอาดตาขึ้น ลดข้อความซ้ำ
 อ่านตัวอักษรในโหมดสว่างได้ชัดขึ้น
-ส่งความคิดเห็นได้ง่ายขึ้น
+สั่ง Siri เริ่มทำอาหารหรือถามเวลาเหลือ
 มีแพ็กเกจรายสัปดาห์ รายเดือน และรายปี
 รับของขวัญเมื่อเรานำไอเดียของคุณไปใช้
 
@@ -110,7 +110,7 @@ Ganhe um presente se usarmos sua ideia
 
 Màn hình gọn hơn, bớt nội dung lặp
 Chữ dễ đọc hơn ở chế độ sáng
-Gửi góp ý đơn giản hơn
+Nhờ Siri bắt đầu nấu hay hỏi giờ còn lại
 Thêm gói tuần, tháng và năm
 Nhận quà khi ý tưởng của bạn được dùng
 
@@ -118,7 +118,7 @@ Nhận quà khi ý tưởng của bạn được dùng
 
 Přehlednější obrazovky bez opakování
 Text je ve světlém režimu čitelnější
-Poslat názor je teď jednodušší
+Siri spustí vaření a řekne zbývající čas
 Nové týdenní, měsíční a roční tarify
 Dárek, když využijeme váš nápad
 
@@ -126,7 +126,7 @@ Dárek, když využijeme váš nápad
 
 Renere skærme uden gentagelser
 Teksten er lettere at læse i lys tilstand
-Det er nemmere at sende feedback
+Bed Siri starte eller sige resttiden
 Nye uge-, måneds- og årsabonnementer
 Få en gave, når vi bruger din idé
 
@@ -134,7 +134,7 @@ Få en gave, når vi bruger din idé
 
 Πιο καθαρές οθόνες χωρίς επαναλήψεις
 Το κείμενο διαβάζεται πιο εύκολα στο φως
-Πιο απλή αποστολή σχολίων
+Ξεκινήστε μαγείρεμα ή ρωτήστε το Siri
 Νέα πλάνα ανά εβδομάδα, μήνα και έτος
 Δώρο αν χρησιμοποιήσουμε την ιδέα σας
 
@@ -142,7 +142,7 @@ Få en gave, når vi bruger din idé
 
 Selkeämmät näkymät ilman toistoa
 Teksti erottuu paremmin vaaleassa tilassa
-Palautteen lähettäminen on helpompaa
+Pyydä Siriä aloittamaan tai kysy aikaa
 Uudet viikko-, kuukausi- ja vuositilaukset
 Saat lahjan, kun käytämme ideaasi
 
@@ -150,7 +150,7 @@ Saat lahjan, kun käytämme ideaasi
 
 Layar lebih rapi tanpa teks berulang
 Teks lebih mudah dibaca di mode terang
-Mengirim masukan jadi lebih mudah
+Minta Siri mulai masak atau cek waktu
 Paket mingguan, bulanan, dan tahunan baru
 Dapat hadiah jika idemu kami pakai
 
@@ -158,7 +158,7 @@ Dapat hadiah jika idemu kami pakai
 
 Ryddigere skjermer uten gjentakelser
 Teksten er lettere å lese i lys modus
-Det er enklere å sende tilbakemelding
+Be Siri starte eller si gjenstående tid
 Nye uke-, måneds- og årsabonnementer
 Få en gave når vi bruker ideen din
 
@@ -166,7 +166,7 @@ Få en gave når vi bruker ideen din
 
 Rustigere schermen zonder herhaling
 Tekst is beter leesbaar in lichte modus
-Feedback sturen is eenvoudiger
+Vraag Siri te starten of de resttijd
 Nieuwe week-, maand- en jaarabonnementen
 Krijg een cadeau als we je idee gebruiken
 
@@ -174,7 +174,7 @@ Krijg een cadeau als we je idee gebruiken
 
 Czytelniejsze ekrany bez powtórzeń
 Tekst jest wyraźniejszy w jasnym trybie
-Łatwiej wysłać opinię
+Poproś Siri o start lub pozostały czas
 Nowe plany: tydzień, miesiąc i rok
 Prezent, gdy wykorzystamy Twój pomysł
 
@@ -182,7 +182,7 @@ Prezent, gdy wykorzystamy Twój pomysł
 
 Renare skärmar utan upprepningar
 Texten är lättare att läsa i ljust läge
-Det är enklare att skicka synpunkter
+Be Siri starta eller säga tiden kvar
 Nya vecko-, månads- och årsplaner
 Få en gåva när vi använder din idé
 
@@ -190,7 +190,7 @@ Få en gåva när vi använder din idé
 
 Tekrarsız, daha sade ekranlar
 Açık modda yazılar daha rahat okunuyor
-Görüş göndermek artık daha kolay
+Siri ile başlatın veya süreyi sorun
 Yeni haftalık, aylık ve yıllık planlar
 Fikrini kullanırsak hediye kazan
 
@@ -198,7 +198,7 @@ Fikrini kullanırsak hediye kazan
 
 شاشات أنظف دون تكرار
 النص أوضح في الوضع الفاتح
-إرسال رأيك صار أسهل
+اطلب من Siri بدء الطهي أو الوقت المتبقي
 خطط جديدة أسبوعية وشهرية وسنوية
 هدية شكر إذا استخدمنا فكرتك
 
