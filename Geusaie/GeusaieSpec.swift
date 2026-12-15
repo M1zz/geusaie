@@ -41,6 +41,16 @@ enum GeusaieSpec: LeeoAppSpec {
             termsURL: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!,
             gate: LeeoGatePolicy(proOnly: Set(GeusaieFeature.allCases.map(\.rawValue))),
             // 개발자 응원하기(팁) — 소모성 셋. 기능을 열지 않는다.
+            // 선물하기 — Pro 1개월 · 1년 구독 선물. 보내는 사람이 소모성 선물 상품을 사면 허브 공개 DB 의
+            // 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (GeusaieProducts.giftMonthlyID, GeusaieProducts.monthlyID, LeeoGiftTerm.month),
+                (GeusaieProducts.giftYearlyID, GeusaieProducts.yearlyID, .year),
+            ].map { gift, grants, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: GeusaieProducts.tipProductIDs)))
 
     /// 익명 사용 통계 → FeedbackHub(CloudKit). 기본값(Noop)이면 부트스트랩이 아무것도 보내지 않는다.
