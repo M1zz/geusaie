@@ -47,6 +47,7 @@
 		B1000000000000000000A001 /* GeusaiePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A001 /* GeusaiePro.swift */; };
 		B1000000000000000000A002 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A002 /* PaywallView.swift */; };
 		B20000000000000000000001 /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* PlanTests.swift */; };
+		B5EC6D37B4CA8271E8F797CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BBB59664E8996FA2A530987 /* Foundation.framework */; };
 		C8882293AB2D976FF90E57AD /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E83D3BFB9A6AE9D99CDF579 /* LeeoKit */; };
 		D361B9AC4028C598BAEB63EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF4E9827BBA4CB743E6492BA /* Assets.xcassets */; };
 		E458BB7F77B5F2F6B8D2B1CE /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D0ED7BD55AB3F8533FF9B93B /* AppShortcuts.xcstrings */; };
@@ -68,6 +69,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 16AA4084FB5FF4F7EF3BB605;
 			remoteInfo = GeusaieWatchWidget;
+		};
+		C1F726D0CDB25635A80ED345 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D00000000000000000000002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D00000000000000000000001;
+			remoteInfo = Geusaie;
 		};
 		D20000000000000000000002 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -115,6 +123,7 @@
 		71E2EB2F07DDFD9C6DFAF8C9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7835BF2E066785435900BFC5 /* CookRemote.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookRemote.swift; sourceTree = "<group>"; };
 		78C67A9E5A1D1A4695D3C922 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
+		7BBB59664E8996FA2A530987 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		80C39DA2307ACC9DA18D17FD /* GeusaieWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieWatchWidget.entitlements; sourceTree = "<group>"; };
 		862C42175C3F6C8EBE2FB27C /* WatchDemo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchDemo.swift; sourceTree = "<group>"; };
 		91B1131D44783EDC2BB08231 /* GeusaieWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeusaieWatchApp.swift; sourceTree = "<group>"; };
@@ -123,6 +132,7 @@
 		A5F8F0CD5FD1B0016F08BD14 /* GeusaieWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeusaieWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B44D223BB00DE08F1BFAA313 /* NextStepIntent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NextStepIntent.swift; sourceTree = "<group>"; };
 		C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenStandBody.swift; sourceTree = "<group>"; };
+		CB09167860D9ABAB683DAEA6 /* GeusaieUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeusaieUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0ED7BD55AB3F8533FF9B93B /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		D3117B1523FCDF8808652AE7 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		DD445A049EB1B94CA9E3887B /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -152,6 +162,16 @@
 		FF4E9827BBA4CB743E6492BA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		81CDD04AE3D1524A46A2D1AB /* GeusaieUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = GeusaieUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		092ACD68ECC29F906B5790D3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -164,6 +184,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CECD81D06946AF50B797699F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5EC6D37B4CA8271E8F797CA /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -234,6 +262,7 @@
 			isa = PBXGroup;
 			children = (
 				6058125092C76EF4B73AF2C7 /* watchOS */,
+				E5BEFA0FB058942F5333984C /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -248,6 +277,7 @@
 				95E8DC196765C8F1EA468AF0 /* Frameworks */,
 				927FEB7FD8E7F4CD433D94C8 /* GeusaieWatch */,
 				46F2BA505106FF425E0F687A /* GeusaieWatchWidget */,
+				81CDD04AE3D1524A46A2D1AB /* GeusaieUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -292,6 +322,7 @@
 				F200000000000000000000AA /* GeusaieTests.xctest */,
 				A5F8F0CD5FD1B0016F08BD14 /* GeusaieWatch.app */,
 				58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */,
+				CB09167860D9ABAB683DAEA6 /* GeusaieUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -302,6 +333,14 @@
 				F20000000000000000000001 /* PlanTests.swift */,
 			);
 			path = GeusaieTests;
+			sourceTree = "<group>";
+		};
+		E5BEFA0FB058942F5333984C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				7BBB59664E8996FA2A530987 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -323,6 +362,27 @@
 			productName = GeusaieWatchWidget;
 			productReference = 58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
+		};
+		C59B711D7EEBADE0D9FDAEE8 /* GeusaieUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACFD18952FC93E731A657DC2 /* Build configuration list for PBXNativeTarget "GeusaieUITests" */;
+			buildPhases = (
+				D9DEA91CB86768C0366D1024 /* Sources */,
+				CECD81D06946AF50B797699F /* Frameworks */,
+				0833E91C7A29171B29B542FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				64E56E64E3E425C0AEE2AD1B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				81CDD04AE3D1524A46A2D1AB /* GeusaieUITests */,
+			);
+			name = GeusaieUITests;
+			productName = GeusaieUITests;
+			productReference = CB09167860D9ABAB683DAEA6 /* GeusaieUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		D00000000000000000000001 /* Geusaie */ = {
 			isa = PBXNativeTarget;
@@ -446,11 +506,19 @@
 				D20000000000000000000001 /* GeusaieTests */,
 				DB007E8A1F77183A4F5887BB /* GeusaieWatch */,
 				16AA4084FB5FF4F7EF3BB605 /* GeusaieWatchWidget */,
+				C59B711D7EEBADE0D9FDAEE8 /* GeusaieUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		0833E91C7A29171B29B542FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		16C876C499D2C4130C7C1A9C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -500,6 +568,13 @@
 				53B99B854C9BE8D3DE80904F /* PotComplication.swift in Sources */,
 				7C14D1CC6EEB94745629E0C1 /* CookSnapshot.swift in Sources */,
 				4A8C1394C3E64795B61F47F8 /* WatchStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9DEA91CB86768C0366D1024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -567,6 +642,12 @@
 			target = DB007E8A1F77183A4F5887BB /* GeusaieWatch */;
 			targetProxy = 047701DB73A28A2D9F0E43F4 /* PBXContainerItemProxy */;
 		};
+		64E56E64E3E425C0AEE2AD1B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Geusaie;
+			target = D00000000000000000000001 /* Geusaie */;
+			targetProxy = C1F726D0CDB25635A80ED345 /* PBXContainerItemProxy */;
+		};
 		D20000000000000000000003 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = D00000000000000000000001 /* Geusaie */;
@@ -601,6 +682,24 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		5E453AB4740330BC8B5EA25A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.geusaie.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Geusaie;
 			};
 			name = Debug;
 		};
@@ -920,6 +1019,25 @@
 			};
 			name = Debug;
 		};
+		E973CEEEAFBDB56D3B6135E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.geusaie.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Geusaie;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -955,6 +1073,15 @@
 			buildConfigurations = (
 				8CC59E9BD1BF78038B304E9E /* Release */,
 				030CEDBEFB97CE2F7C4FDFF7 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACFD18952FC93E731A657DC2 /* Build configuration list for PBXNativeTarget "GeusaieUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E973CEEEAFBDB56D3B6135E4 /* Release */,
+				5E453AB4740330BC8B5EA25A /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
