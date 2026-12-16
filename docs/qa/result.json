@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-16",
+  "commit": "0501bab",
+  "verdict": "needs-human",
+  "passed": 31,
+  "failed": 1,
+  "bugs": [
+    {
+      "id": "B1",
+      "title": "냄비를 기다리는 동안 '다음' 버튼이 눌러도 아무 반응이 없다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test15_NextWhileWaitingResponds"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "S1",
+      "title": "요리 중 앱이 강제로 꺼지면 진행이 모두 사라진다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test04_ObserveCookAfterKill"
+    },
+    {
+      "id": "S2",
+      "title": "한국어는 요리 시작 때 마이크가 저절로 켜지고 끈 선택을 기억하지 않는다(영어는 꺼진 채 시작)",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test03_ObserveMicChoiceNextCook"
+    },
+    {
+      "id": "S3",
+      "title": "페이월에서 평생($4.99)이 연 구독($5.99/년)보다 싸다",
+      "severity": "low",
+      "locale": "en-US",
+      "test": "GeusaieUITests/QALocaleTests/testEnglishUS"
+    },
+    {
+      "id": "S4",
+      "title": "마늘 · 오일을 볶은 뒤에도 소스팬이 '비어 있음'으로 보인다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAFullCookTests/testFullAglioOlio"
+    }
+  ],
+  "notChecked": [
+    "냄비 끝 알림 도착(다른 앱을 볼 때)",
+    "실제 음성 '다음' 인식",
+    "구매 복원(Apple 계정 로그인 필요)",
+    "결제 · 선물 · 팁 확정",
+    "Apple Watch 앱 · 알림에서 넘기기",
+    "iPad 화면",
+    "백업 지금 백업 · 내보내기 · 가져오기",
+    "토마토 크림 끝까지 요리",
+    "나머지 23개 언어(en-GB, ja, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr, ar)"
+  ],
+  "device": "iPhone 16 Plus 실기기 (iOS 27.2.1)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
+  "failures": [
+    {
+      "feature": "냄비 기다리는 중 다음 넘기기",
+      "what": "손이 빈 기다림 화면에서 켜진 색의 다음 버튼을 눌렀는데 화면이 그대로다",
+      "test": "GeusaieUITests/QAButtonTests/test15_NextWhileWaitingResponds",
+      "locale": "ko"
+    }
+  ],
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "레시피 목록",
+      "what": "홈에 알리오 올리오 · 토마토 크림 파스타가 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test01_HomeListsRecipes"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "시작 전 계획 보기",
+      "what": "레시피를 여니 첫 할 일 · 면냄비/소스팬 · 타임라인 · 완성 예정 시각이 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test02_PreviewShowsPlan"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "지금 할 일 하나 · 다음으로 넘기기",
+      "what": "요리 시작 뒤 다음을 누르니 '물 올리고 센 불 켜기'에서 '재료 꺼내고 팬 올리기'로 넘어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test03_NextMovesToNextTask"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "냄비마다 따로 세는 시간",
+      "what": "물을 올리자 면냄비 남은 시간이 6초 사이 줄었고 소스팬은 따로 비어 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test04_PotCountsDown"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "일시정지",
+      "what": "일시정지 중 5초 동안 진행 시간이 멈췄고 재개하니 다시 흘렀다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test05_PauseStopsClock"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "늦어지면 뒤가 함께 밀림",
+      "what": "첫 일을 2분 넘게 붙잡으니 완성 예정 시각이 10:25에서 10:27로 늦어졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test06_LateShiftsFinishTime"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "말로 넘기기 · 마이크 표시",
+      "what": "조리 중 마이크 켜짐이 화면에 보였고 조리를 나가니 사라졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test07_MicShownOnlyWhileCooking"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "마이크 끄기",
+      "what": "마이크 끄기를 누르니 켜짐 표시가 사라졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test08_MicCanBeTurnedOff"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "글자 크기 네 단계",
+      "what": "보통 · 크게 · 더 크게 · 아주 크게가 있고 아주 크게로 바꾸니 지금 할 일 글자가 커졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test09_FontSizeFourSteps"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "잠긴 레시피 팩",
+      "what": "김치찌개를 누르니 Pro 안내가 뜨고 나중에로 닫으니 홈으로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test10_LockedPackShowsPaywall"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "두 번째 무료 레시피",
+      "what": "토마토 크림 파스타 요리가 시작되고 다음으로 넘어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QACoreTests/test11_TomatoCreamStarts"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "처음부터 끝까지 요리",
+      "what": "알리오 올리오를 다음만 눌러 12분 52초에 '완성됐어요'와 두 냄비 '다 썼어요'까지 갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAFullCookTests/testFullAglioOlio"
+    },
+    {
+      "area": "저장",
+      "feature": "온보딩 한 번만",
+      "what": "온보딩을 마치고 강제로 껐다 켜니 바로 홈이 나왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test01_OnboardingNotShownAgain"
+    },
+    {
+      "area": "저장",
+      "feature": "글자 크기 기억",
+      "what": "더 크게로 바꾸고 강제로 껐다 켜니 그대로 더 크게였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test02_FontSizeSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "마이크 끈 선택",
+      "what": "마이크를 끄고 다시 켠 뒤 새 요리를 시작하니 마이크가 다시 켜졌다(약속 없음, 의심으로 적음)",
+      "result": "skip",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test03_ObserveMicChoiceNextCook"
+    },
+    {
+      "area": "저장",
+      "feature": "요리 중 강제 종료",
+      "what": "두 단계 넘긴 뒤 강제로 끄고 켜니 진행이 사라지고 홈이 나왔다(약속 없음, 의심으로 적음)",
+      "result": "skip",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAPersistenceTests/test04_ObserveCookAfterKill"
+    },
+    {
+      "area": "다국어",
+      "feature": "번역 누락 · 키 노출",
+      "what": "14개 화면에서 번역 키가 그대로 보이는 글이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QALocaleTests/testKorean"
+    },
+    {
+      "area": "다국어",
+      "feature": "잘림 · 겹침",
+      "what": "14개 화면 스크린샷에서 잘리거나 겹친 글자가 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QALocaleTests/testKorean"
+    },
+    {
+      "area": "다국어",
+      "feature": "번역 누락 · 키 노출",
+      "what": "14개 화면에 한글이나 번역 키가 섞이지 않았다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "GeusaieUITests/QALocaleTests/testEnglishUS"
+    },
+    {
+      "area": "다국어",
+      "feature": "잘림 · 겹침",
+      "what": "14개 화면 스크린샷에서 잘리거나 겹친 글자가 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "GeusaieUITests/QALocaleTests/testEnglishUS"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 그사이에 Pro",
+      "what": "누르니 Pro 안내가 뜨고 닫혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test01_ProRow"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 구매 복원",
+      "what": "누르니 시스템의 Apple 계정 로그인 창이 떠서 취소했다(사람이 볼 것)",
+      "result": "skip",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test02_Restore"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 피드백 보내기",
+      "what": "피드백 양식이 열리고 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test03_Feedback"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · Siri와 단축어",
+      "what": "단축어 세 개가 보이는 화면이 열리고 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test04_Shortcuts"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 백업 및 복원",
+      "what": "백업 목록 화면이 열리고 뒤로로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test05_Backup"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 앞으로 만들 기능",
+      "what": "로드맵 화면이 열리고 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test06_Roadmap"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 친구에게 소개하기",
+      "what": "공유 창이 뜨고 닫혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test07_Share"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 개발자 응원하기",
+      "what": "응원 화면이 열리고 돌아왔다(결제는 안 누름)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test08_Support"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · Pro 선물하기",
+      "what": "선물 안내 화면이 열리고 돌아왔다(결제는 안 누름)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test09_Gift"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 · 사용 방법 다시 보기",
+      "what": "온보딩 세 장이 다시 나오고 시작하기로 닫혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test10_ReplayOnboarding"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 닫기",
+      "what": "닫기를 누르니 홈으로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test11_SettingsClose"
+    },
+    {
+      "area": "버튼",
+      "feature": "미리보기 닫기",
+      "what": "레시피 미리보기에서 닫기를 누르니 홈으로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test12_PreviewClose"
+    },
+    {
+      "area": "버튼",
+      "feature": "조리 나가기 취소",
+      "what": "나가기 확인에서 취소하니 진행 중인 단계가 그대로 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test13_ExitCancelKeepsCooking"
+    },
+    {
+      "area": "버튼",
+      "feature": "페이월 · 주 · 월 구독 보기",
+      "what": "누르니 다른 요금제가 펼쳐졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test14_PaywallMorePlans"
+    },
+    {
+      "area": "버튼",
+      "feature": "냄비 기다리는 중 다음",
+      "what": "손이 빈 기다림 화면에서 다음을 눌러도 아무것도 바뀌지 않았다(두 번 재현)",
+      "result": "fail",
+      "locale": "ko",
+      "test": "GeusaieUITests/QAButtonTests/test15_NextWhileWaitingResponds"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "냄비 끝 알림",
+      "what": "시험이 화면을 붙잡고 있어 알림 도착을 볼 수 없었다",
+      "result": "skip"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "실제 음성으로 다음",
+      "what": "소리 인식은 사람이 말해 봐야 한다",
+      "result": "skip"
+    }
+  ]
+}
