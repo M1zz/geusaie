@@ -26,11 +26,6 @@ struct SettingsView: View {
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                     LeeoShareAppLink<GeusaieSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다. 아무것도 열지 않는다 (→ GeusaieTipJar.swift)
-                    LeeoTipJarLink<GeusaieSpec>(tipJar: purchases.tipJar)
-                    if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: purchases.store.gifts)
-                    }
                 }
 
                 Section("도움말") {
@@ -62,8 +57,9 @@ struct SettingsView: View {
         .tint(Theme.terracotta)
     }
 
-    // MARK: - 그사이에 Pro
+    // MARK: - 요금제와 응원
 
+    /// 요금제 · 응원 · 선물을 설정 맨 위 한 칸에. 복원은 칸 끝에 둔다.
     private var proSection: some View {
         Section {
             if purchases.isPro {
@@ -91,10 +87,17 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            // 개발자 응원하기 - 판매 중인 팁이 있어야 선다. 아무것도 열지 않는다 (→ GeusaieTipJar.swift)
+            LeeoTipJarLink<GeusaieSpec>(tipJar: purchases.tipJar)
+            if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: purchases.store.gifts)
+            }
             Button("구매 복원") {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)
