@@ -1,5 +1,157 @@
 # 그사이에 릴리즈 노트
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+그사이에 Pro를 소중한 사람에게 선물할 수 있어요
+요금제와 응원하기, 선물하기를 설정 맨 위에 모았어요
+설정에서 같은 개발자의 다른 앱도 둘러볼 수 있어요
+
+### App Store (en, en)
+
+You can now gift Geusaie Pro to someone special
+Plans, tips and gifts now sit together at the top of Settings
+Browse the developer's other apps right from Settings
+
+### App Store (en-GB)
+
+You can now gift Geusaie Pro to someone special
+Plans, tips and gifts now sit together at the top of Settings
+Browse the developer's other apps right from Settings
+
+### App Store (ja, ja)
+
+大切な人にProをプレゼントできるようになりました
+プラン、応援、ギフトを設定のいちばん上にまとめました
+設定から同じ開発者のほかのアプリも見られます
+
+### App Store (zh-Hans, zh-Hans)
+
+现在可以把 Pro 送给重要的人
+套餐、支持开发者和礼物都集中到设置最上方
+在设置中即可浏览同一开发者的其他应用
+
+### App Store (zh-Hant, zh-Hant)
+
+現在可以把 Pro 送給重要的人
+方案、支持開發者和禮物都集中到設定最上方
+在設定中就能瀏覽同一開發者的其他 App
+
+### App Store (Russian, ru)
+
+Теперь Pro можно подарить близкому человеку
+Тарифы, поддержка и подарки собраны вверху настроек
+В настройках можно посмотреть другие приложения автора
+
+### App Store (Spanish, es)
+
+Ahora puedes regalar Pro a alguien especial
+Planes, apoyo y regalos están juntos al inicio de Ajustes
+Descubre otras apps del desarrollador desde Ajustes
+
+### App Store (German, de)
+
+Du kannst Pro jetzt an liebe Menschen verschenken
+Abos, Unterstützung und Geschenke stehen oben in den Einstellungen
+Entdecke weitere Apps des Entwicklers in den Einstellungen
+
+### App Store (French, fr)
+
+Vous pouvez désormais offrir Pro à un proche
+Formules, soutien et cadeaux sont réunis en haut des Réglages
+Découvrez les autres apps du développeur depuis les Réglages
+
+### App Store (Italian, it)
+
+Ora puoi regalare Pro a una persona speciale
+Piani, supporto e regali sono in cima alle Impostazioni
+Scopri le altre app dello sviluppatore dalle Impostazioni
+
+### App Store (pt-BR, pt-BR)
+
+Agora você pode dar o Pro de presente a alguém especial
+Planos, apoio e presentes ficam juntos no topo dos Ajustes
+Conheça outros apps do desenvolvedor pelos Ajustes
+
+### App Store (Thai, th)
+
+ตอนนี้ส่ง Pro เป็นของขวัญให้คนสำคัญได้แล้ว
+รวมแพ็กเกจ การสนับสนุน และของขวัญไว้บนสุดของการตั้งค่า
+ดูแอปอื่นของผู้พัฒนาได้จากการตั้งค่า
+
+### App Store (Vietnamese, vi)
+
+Giờ bạn có thể tặng Pro cho người thân yêu
+Gói, ủng hộ và quà tặng được gom lên đầu phần Cài đặt
+Xem các ứng dụng khác của nhà phát triển ngay trong Cài đặt
+
+### App Store (Czech, cs)
+
+Pro teď můžete darovat někomu blízkému
+Tarify, podpora a dárky jsou nahoře v Nastavení
+V Nastavení najdete i další aplikace od vývojáře
+
+### App Store (Danish, da)
+
+Nu kan du give Pro i gave til en, du holder af
+Abonnementer, støtte og gaver samlet øverst i Indstillinger
+Se udviklerens andre apps direkte fra Indstillinger
+
+### App Store (Greek, el)
+
+Τώρα μπορείτε να χαρίσετε το Pro σε κάποιον αγαπημένο
+Πακέτα, υποστήριξη και δώρα μαζί στην κορυφή των Ρυθμίσεων
+Δείτε άλλες εφαρμογές του δημιουργού από τις Ρυθμίσεις
+
+### App Store (Finnish, fi)
+
+Voit nyt antaa Pron lahjaksi läheisellesi
+Tilaukset, tuki ja lahjat löytyvät asetusten ylhäältä
+Katso kehittäjän muita sovelluksia asetuksista
+
+### App Store (Indonesian, id)
+
+Kini kamu bisa menghadiahkan Pro untuk orang tersayang
+Paket, dukungan, dan hadiah ada di bagian atas Pengaturan
+Lihat aplikasi lain dari pengembang langsung di Pengaturan
+
+### App Store (Norwegian, nb)
+
+Nå kan du gi Pro i gave til noen du er glad i
+Abonnement, støtte og gaver samlet øverst i Innstillinger
+Se utviklerens andre apper rett fra Innstillinger
+
+### App Store (Dutch, nl)
+
+Je kunt Pro nu cadeau geven aan iemand die je dierbaar is
+Abonnementen, steun en cadeaus staan bovenaan in Instellingen
+Bekijk andere apps van de ontwikkelaar via Instellingen
+
+### App Store (Polish, pl)
+
+Możesz teraz podarować Pro komuś bliskiemu
+Plany, wsparcie i prezenty są teraz na górze Ustawień
+W Ustawieniach zobaczysz inne aplikacje twórcy
+
+### App Store (Swedish, sv)
+
+Nu kan du ge bort Pro till någon du tycker om
+Abonnemang, stöd och gåvor samlade högst upp i Inställningar
+Se utvecklarens andra appar direkt i Inställningar
+
+### App Store (Turkish, tr)
+
+Artık Pro'yu sevdiğin birine hediye edebilirsin
+Planlar, destek ve hediyeler Ayarlar'ın en üstünde
+Geliştiricinin diğer uygulamalarına Ayarlar'dan göz at
+
+### App Store (Arabic, ar)
+
+يمكنك الآن إهداء Pro لشخص عزيز
+جمعنا الخطط والدعم والهدايا أعلى الإعدادات
+تصفّح تطبيقات المطوّر الأخرى من الإعدادات
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
