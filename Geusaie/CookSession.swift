@@ -30,6 +30,8 @@ final class CookSession: ObservableObject {
     @Published private(set) var state = CookState()
     /// 냄비 때문에 끊겼던 도마 일 (돌아오면 '이어서')
     @Published private(set) var interrupted: Set<String> = []
+    /// 손이 빈 채 냄비만 기다리다 "다음"을 부른 냄비 — 벌써 다 됐는지 물어본다 (→ CookView)
+    @Published var askedPot: RecipeStep?
 
     enum Phase: Equatable {
         case idle
@@ -92,7 +94,7 @@ final class CookSession: ObservableObject {
         return Plan(recipe, s)
     }
 
-    /// 다 됐을 때의 예상 시각 ("18:45") — 24시간 표기.
+    /// 다 됐을 때의 예상 시각 ("18:45", "00:36") — 24시간 표기. 옆 칸의 걸린 시간("0:36")과 헷갈리지 않게 시는 늘 두 자리.
     /// 오전/오후를 붙이면 칸이 좁아 잘리고, 로케일 포맷터에서 잔재 글자가 남는다.
     var finishClock: String {
         let left = max(0, plan.total - elapsed)
@@ -103,7 +105,7 @@ final class CookSession: ObservableObject {
     private static let clockFormat: DateFormatter = {
         let f = DateFormatter()
         f.locale = Locale(identifier: "en_US_POSIX")
-        f.dateFormat = "H:mm"
+        f.dateFormat = "HH:mm"
         return f
     }()
 
@@ -203,8 +205,10 @@ final class CookSession: ObservableObject {
                 return PotState(lane: lane, kind: .finished, step: nil,
                                 remaining: 0, total: 0, text: String(localized: "다 썼어요"))
             }
-            return PotState(lane: lane, kind: .empty, step: nil,
-                            remaining: 0, total: 0, text: String(localized: "비어 있음"))
+            // 앞의 일은 끝났고 다음 차례를 기다린다 — 볶아 둔 마늘이 든 팬은 비어 있지 않다
+            let started = chain.contains { state.doneAt[$0.id] != nil }
+            return PotState(lane: lane, kind: .empty, step: nil, remaining: 0, total: 0,
+                            text: started ? String(localized: "기다리는 중") : String(localized: "비어 있음"))
         }
     }
 
@@ -338,6 +342,7 @@ final class CookSession: ObservableObject {
 
     /// "다음" — 지금 하고 있는 일을 끝냈다고 알린다.
     /// 냄비 일이 걸려 있으면 그것부터 지우고, 아니면 도마 일을 끝낸다.
+    /// 손은 비고 냄비만 도는 중이면, 잘못 눌러 시계가 날아가지 않게 먼저 묻는다.
     func advance() {
         if case .paused = phase { resume(); return }
         guard case .running = phase, let recipe else { return }
@@ -349,10 +354,24 @@ final class CookSession: ObservableObject {
             state.doneAt[prep.id] = e
             if state.startedAt[prep.id] == nil { state.startedAt[prep.id] = e }
             haptic(.success)
+        } else if let pot = runningCooks.min(by: { countdown(for: $0) < countdown(for: $1) }) {
+            askedPot = pot
+            return
         }
 
         if allHandsDone && runningCooks.isEmpty { finish() }
     }
+
+    /// 냄비가 시계보다 먼저 다 됐다 (물이 일찍 끓었을 때) — 지금 끝내고 다음 동작으로 넘어간다
+    func finishPotEarly(_ pot: RecipeStep) {
+        guard case .running = phase, state.startedAt[pot.id] != nil, state.doneAt[pot.id] == nil else { return }
+        state.doneAt[pot.id] = elapsed
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [Self.alarmID(pot)])
+        haptic(.success)
+        if allHandsDone && runningCooks.isEmpty { finish() }
+    }
+
+    private static func alarmID(_ cook: RecipeStep) -> String { "cook-\(cook.id)" }
 
     /// 냄비 동작 하나를 끝낸다. 그 동작이 냄비를 걸어두는 일이었다면, 지금부터 냄비가 돈다.
     private func completeAction(_ due: RecipeStep, in recipe: Recipe, at e: Int) {
@@ -515,7 +534,7 @@ final class CookSession: ObservableObject {
         let idx = chain.firstIndex { $0.id == cook.id } ?? 0
         let next = idx + 1 < chain.count ? chain[idx + 1] : nil
         return CookSnapshot.Alarm(
-            id: "cook-\(cook.id)", at: at,
+            id: Self.alarmID(cook), at: at,
             title: String(localized: "\(cook.emoji) \(cook.name) 다 됐어요"),
             body: next.map { String(localized: "\($0.emoji) \($0.name) — 지금 하세요") } ?? String(localized: "보러 오세요"),
             urgent: next?.deadline ?? false,

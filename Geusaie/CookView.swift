@@ -138,6 +138,15 @@ struct CookView: View {
         } message: {
             Text("타이머가 초기화되고 진행 상황이 사라집니다.")
         }
+        // 냄비만 기다리다 "다음" — 벌써 다 됐으면 넘어간다
+        .alert("벌써 다 됐나요?", isPresented: Binding(get: { session.askedPot != nil },
+                                                  set: { if !$0 { session.askedPot = nil } }),
+               presenting: session.askedPot) { pot in
+            Button("다 됐어요") { session.finishPotEarly(pot) }
+            Button("더 기다리기", role: .cancel) { }
+        } message: { pot in
+            Text(verbatim: "\(pot.emoji) \(pot.name)")
+        }
         // 남은 시간을 버리고 완성 처리하는 것 방지
         .confirmationDialog("완성 처리할까요?",
                             isPresented: $showFinishConfirm, titleVisibility: .visible) {

@@ -177,6 +177,44 @@ final class HelperTests: XCTestCase {
     }
 }
 
+// 냄비만 기다리는 동안의 "다음"
+final class WaitingForPotTests: XCTestCase {
+
+    /// 손이 비었을 때 "다음"은 죽은 버튼이 아니다 — 먼저 묻고, 다 됐다고 하면 다음 냄비 일로 넘어간다
+    @MainActor
+    func testNextWhileWaitingAsksThenMovesOn() throws {
+        let session = CookSession()
+        session.prepare(RecipeDB.aglioOlio)
+        session.begin()
+        defer { session.reset() }
+        for _ in 0..<10 where session.dueAction != nil || session.currentPrep != nil { session.advance() }
+        XCTAssertNil(session.askedPot)
+        XCTAssertEqual(session.runningCooks.map(\.id), ["ao-boil"])
+
+        session.advance()
+        let pot = try XCTUnwrap(session.askedPot, "냄비를 기다릴 때 다음을 눌러도 반응이 없다")
+        XCTAssertEqual(session.runningCooks.map(\.id), ["ao-boil"], "묻기만 했는데 시계가 멈췄다")
+
+        session.finishPotEarly(pot)
+        XCTAssertEqual(session.dueAction?.id, "ao-drop")
+    }
+
+    /// 한 번 쓴 팬이 다음 차례를 기다릴 때 '비어 있음'이라고 하지 않는다
+    @MainActor
+    func testUsedPanIsNotCalledEmpty() throws {
+        let session = CookSession()
+        session.start(RecipeDB.aglioOlio, at: 477)
+        defer { session.reset() }
+        let untouched = CookSession()
+        untouched.prepare(RecipeDB.aglioOlio)
+        let empty = try XCTUnwrap(untouched.potStates.last?.text)
+        XCTAssertEqual(session.dueAction?.id, "ao-garlic")
+        session.advance()
+        XCTAssertNil(session.dueAction)
+        XCTAssertNotEqual(session.potStates.last?.text, empty)
+    }
+}
+
 // Siri 가 말하는 남은 분 · Siri 로 고르는 요리
 final class SiriCookTests: XCTestCase {
 
