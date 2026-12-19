@@ -26,6 +26,7 @@
 		7C14D1CC6EEB94745629E0C1 /* CookSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF7CE2435BE7B7F293B06CF /* CookSnapshot.swift */; };
 		86B93E329CC8EE8051262967 /* WatchDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862C42175C3F6C8EBE2FB27C /* WatchDemo.swift */; };
 		8C89B34B00635260EAA5D96B /* CookRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7835BF2E066785435900BFC5 /* CookRemote.swift */; };
+		B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */; };
 		A17C0DE00000000000000002 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000001 /* InfoPlist.xcstrings */; };
 		A17C0DE00000000000000004 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000003 /* AppShortcuts.xcstrings */; };
 		B00000000000000000000001 /* GeusaieApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* GeusaieApp.swift */; };
@@ -47,6 +48,7 @@
 		B1000000000000000000A001 /* GeusaiePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A001 /* GeusaiePro.swift */; };
 		B1000000000000000000A002 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A002 /* PaywallView.swift */; };
 		B20000000000000000000001 /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* PlanTests.swift */; };
+		CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */; };
 		B5EC6D37B4CA8271E8F797CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BBB59664E8996FA2A530987 /* Foundation.framework */; };
 		C8882293AB2D976FF90E57AD /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E83D3BFB9A6AE9D99CDF579 /* LeeoKit */; };
 		D361B9AC4028C598BAEB63EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF4E9827BBA4CB743E6492BA /* Assets.xcassets */; };
@@ -122,6 +124,7 @@
 		6C8467633B3CFB82B2ED926B /* GeusaieRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeusaieRoadmap.swift; sourceTree = "<group>"; };
 		71E2EB2F07DDFD9C6DFAF8C9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7835BF2E066785435900BFC5 /* CookRemote.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookRemote.swift; sourceTree = "<group>"; };
+		C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		78C67A9E5A1D1A4695D3C922 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
 		7BBB59664E8996FA2A530987 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		80C39DA2307ACC9DA18D17FD /* GeusaieWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieWatchWidget.entitlements; sourceTree = "<group>"; };
@@ -158,6 +161,7 @@
 		F1000000000000000000A002 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		F1000000000000000000A003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		F20000000000000000000001 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
+		16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
 		F200000000000000000000AA /* GeusaieTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeusaieTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF4E9827BBA4CB743E6492BA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -309,6 +313,7 @@
 				A17C0DE00000000000000001 /* InfoPlist.xcstrings */,
 				A17C0DE00000000000000003 /* AppShortcuts.xcstrings */,
 				7835BF2E066785435900BFC5 /* CookRemote.swift */,
+				C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */,
 				C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */,
 				D3117B1523FCDF8808652AE7 /* AppIcon.icon */,
 			);
@@ -331,6 +336,7 @@
 			isa = PBXGroup;
 			children = (
 				F20000000000000000000001 /* PlanTests.swift */,
+				16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */,
 			);
 			path = GeusaieTests;
 			sourceTree = "<group>";
@@ -601,6 +607,7 @@
 				B10000000000000000000005 /* GeusaieShortcuts.swift in Sources */,
 				E6916DFAAA09F8527EB64F18 /* GeusaieRoadmap.swift in Sources */,
 				8C89B34B00635260EAA5D96B /* CookRemote.swift in Sources */,
+				B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */,
 				F14CCCECA2853E5FB025739C /* KitchenStandBody.swift in Sources */,
 				05F44E5DBE8A07C7B8AA9DF1 /* CookSnapshot.swift in Sources */,
 			);
@@ -611,6 +618,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B20000000000000000000001 /* PlanTests.swift in Sources */,
+				CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

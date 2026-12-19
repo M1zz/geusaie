@@ -205,4 +205,6 @@ final class RecipeRouter: ObservableObject {
     @Published var pendingRecipeID: String?
     /// Pro 가 아닌 사람이 단축어로 요리를 열었다 — 조리 화면이 뜬 뒤 그 위에 Pro 안내를 낸다 (→ CookView)
     @Published var siriPaywall = false
+    /// 저녁 메뉴 알림(무료)으로 연 요리 — Siri 안내를 붙이지 않는다.
+    var opensFromReminder = false
 }

@@ -102,9 +102,23 @@ extension CookRemote: WCSessionDelegate {
 extension CookRemote: UNUserNotificationCenterDelegate {
     nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter,
                                             didReceive response: UNNotificationResponse) async {
+        // 저녁 메뉴 알림을 누르면 그 요리를 연다 (→ ComebackReminder.swift).
+        if let recipe = response.notification.request.content.userInfo[ComebackReminder.recipeKey] as? String {
+            await MainActor.run {
+                RecipeRouter.shared.opensFromReminder = true
+                RecipeRouter.shared.pendingRecipeID = recipe
+            }
+            return
+        }
         guard response.actionIdentifier == CookLink.nextAction,
               let step = response.notification.request.content.userInfo[CookLink.stepInfoKey] as? String
         else { return }
         await MainActor.run { self.session?.complete(stepID: step) }
+    }
+
+    /// 앱이 앞에 있을 때는 저녁 메뉴 알림만 배너로 보인다. 냄비 알림은 화면이 이미 말하므로 그대로 숨긴다.
+    nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter,
+                                            willPresent notification: UNNotification) async -> UNNotificationPresentationOptions {
+        notification.request.identifier.hasPrefix(ComebackReminder.idPrefix) ? [.banner, .sound] : []
     }
 }

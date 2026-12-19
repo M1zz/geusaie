@@ -163,6 +163,9 @@ struct RecipeListView: View {
     /// 팩 요리는 열지 않고 그 요리의 순서표와 함께 안내한다.
     private func openFromShortcut(_ id: String) async {
         router.pendingRecipeID = nil
+        // 무료인 저녁 메뉴 알림으로 열었으면 Siri(Pro) 안내를 붙이지 않는다.
+        let fromReminder = router.opensFromReminder
+        router.opensFromReminder = false
         guard session.recipe == nil,
               let recipe = RecipeDB.all.first(where: { $0.id == id }) else { return }
         // 업데이트 직후 처음 켠 먼저 쓰던 사람이 안내를 보지 않게, 영수증을 먼저 읽는다
@@ -178,7 +181,7 @@ struct RecipeListView: View {
             return
         }
         session.prepare(recipe)
-        guard !purchases.allows(.siri) else { return }
+        guard !purchases.allows(.siri), !fromReminder else { return }
         // 조리 화면이 다 올라온 뒤에 그 위로 안내를 낸다 (올라오는 중에 내면 무시된다)
         try? await Task.sleep(for: .seconds(0.8))
         if session.recipe == recipe { router.siriPaywall = true }

@@ -20,6 +20,11 @@ struct SettingsView: View {
             List {
                 proSection
 
+                // 저녁 준비할 때쯤 오늘 요리 하나 — 무료 (→ ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "저녁 메뉴 알림")
+                }
+
                 Section("지원") {
                     LeeoSupportSection<GeusaieSpec>()
                     // 앞으로 만들 기능 — 원본은 GeusaieRoadmap.swift

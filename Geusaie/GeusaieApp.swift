@@ -41,6 +41,8 @@ struct GeusaieApp: App {
                 .task { await Purchases.shared.refresh() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active { Task { await Purchases.shared.refresh() } }
+                    // 저녁 메뉴 알림을 지금 열 수 있는 요리로 다시 채운다.
+                    if phase == .background { ComebackReminder.refresh() }
                 }
                 // 유료가 되면 축하, 모든 사용자가 한 번은 감사 인사를 받는다 (LeeoKit). 판정은 LeeoStore 가 한다.
                 .modifier(Celebrations())
