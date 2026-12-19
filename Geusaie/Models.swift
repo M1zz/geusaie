@@ -97,6 +97,11 @@ struct Recipe: Identifiable, Hashable {
     var previewPlan: Plan { Plan(self, CookState()) }
     var estimatedSeconds: Int { previewPlan.total }
 
+    /// 고를 때 보는 한 줄 — 분 단위면 충분하다 ("약 15분 · 냄비 2개")
+    var summary: String {
+        String(localized: "약 \(Int((Double(estimatedSeconds) / 60).rounded()))분 · 냄비 \(potCount)개")
+    }
+
     /// 계획대로 갔을 때 손이 노는 시간
     var handsIdleSeconds: Int {
         let plan = previewPlan

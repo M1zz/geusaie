@@ -27,6 +27,7 @@
 		86B93E329CC8EE8051262967 /* WatchDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862C42175C3F6C8EBE2FB27C /* WatchDemo.swift */; };
 		8C89B34B00635260EAA5D96B /* CookRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7835BF2E066785435900BFC5 /* CookRemote.swift */; };
 		B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */; };
+		B38637E5BB1B556278FE7901 /* RecipeSpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */; };
 		A17C0DE00000000000000002 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000001 /* InfoPlist.xcstrings */; };
 		A17C0DE00000000000000004 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000003 /* AppShortcuts.xcstrings */; };
 		B00000000000000000000001 /* GeusaieApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* GeusaieApp.swift */; };
@@ -125,6 +126,7 @@
 		71E2EB2F07DDFD9C6DFAF8C9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7835BF2E066785435900BFC5 /* CookRemote.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookRemote.swift; sourceTree = "<group>"; };
 		C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
+		C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeSpotlight.swift; sourceTree = "<group>"; };
 		78C67A9E5A1D1A4695D3C922 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
 		7BBB59664E8996FA2A530987 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		80C39DA2307ACC9DA18D17FD /* GeusaieWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieWatchWidget.entitlements; sourceTree = "<group>"; };
@@ -314,6 +316,7 @@
 				A17C0DE00000000000000003 /* AppShortcuts.xcstrings */,
 				7835BF2E066785435900BFC5 /* CookRemote.swift */,
 				C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */,
+				C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */,
 				C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */,
 				D3117B1523FCDF8808652AE7 /* AppIcon.icon */,
 			);
@@ -608,6 +611,7 @@
 				E6916DFAAA09F8527EB64F18 /* GeusaieRoadmap.swift in Sources */,
 				8C89B34B00635260EAA5D96B /* CookRemote.swift in Sources */,
 				B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */,
+				B38637E5BB1B556278FE7901 /* RecipeSpotlight.swift in Sources */,
 				F14CCCECA2853E5FB025739C /* KitchenStandBody.swift in Sources */,
 				05F44E5DBE8A07C7B8AA9DF1 /* CookSnapshot.swift in Sources */,
 			);

@@ -1,4 +1,5 @@
 import XCTest
+import CoreSpotlight
 @testable import Geusaie
 
 // 시간표(Plan)는 이 앱의 심장이다. 화면은 이 계산을 그대로 그리기만 하므로,
@@ -45,6 +46,19 @@ final class RecipeDataTests: XCTestCase {
         for choice in RecipeChoice.allCases {
             XCTAssertTrue(ids.contains(choice.rawValue), "단축어 요리 \(choice.rawValue) 가 DB 에 없다")
         }
+    }
+}
+
+/// 아이폰 검색 — 모든 요리가 이름으로 올라가고, 누르면 그 요리로 돌아온다
+final class RecipeSpotlightTests: XCTestCase {
+    func testEveryRecipeIsSearchableByName() {
+        let items = RecipeSpotlight.items
+        XCTAssertEqual(items.map(\.uniqueIdentifier), RecipeDB.all.map(\.id))
+        XCTAssertEqual(items.map(\.attributeSet.title), RecipeDB.all.map(\.name))
+
+        let tapped = NSUserActivity(activityType: CSSearchableItemActionType)
+        tapped.userInfo = [CSSearchableItemActivityIdentifier: "tomato-cream"]
+        XCTAssertEqual(RecipeSpotlight.recipeID(from: tapped), "tomato-cream")
     }
 }
 

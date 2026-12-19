@@ -105,7 +105,7 @@ extension CookRemote: UNUserNotificationCenterDelegate {
         // 저녁 메뉴 알림을 누르면 그 요리를 연다 (→ ComebackReminder.swift).
         if let recipe = response.notification.request.content.userInfo[ComebackReminder.recipeKey] as? String {
             await MainActor.run {
-                RecipeRouter.shared.opensFromReminder = true
+                RecipeRouter.shared.opensFree = true
                 RecipeRouter.shared.pendingRecipeID = recipe
             }
             return

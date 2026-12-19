@@ -39,6 +39,7 @@ struct GeusaieApp: App {
                 .leeoFeedbackReplyNotice(GeusaieSpec.self)
                 // 그사이에 Pro — 산 것을 다시 읽는다. 팁 상품 · 끝나지 않은 팁도 LeeoStore 가 함께 챙긴다 (→ GeusaiePro.swift)
                 .task { await Purchases.shared.refresh() }
+                .task(priority: .utility) { RecipeSpotlight.index() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active { Task { await Purchases.shared.refresh() } }
                     // 저녁 메뉴 알림을 지금 열 수 있는 요리로 다시 채운다.
