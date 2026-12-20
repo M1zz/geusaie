@@ -72,7 +72,7 @@ extension GeusaieSpec {
         .init(id: "siri-ai", status: .planned,
               title: NSLocalizedString("앱 이름 없이 Siri로", comment: "Roadmap item: siri-ai"),
               detail: NSLocalizedString("앱 이름을 말하지 않아도 Siri에게 만들 요리를 말하면 조리 화면이 바로 열려요.", comment: "Roadmap item detail: siri-ai")),
-        .init(id: "autosave", status: .planned,
+        .init(id: "autosave", status: .building,
               title: NSLocalizedString("하던 요리 이어서", comment: "Roadmap item: autosave"),
               detail: NSLocalizedString("요리하다 앱이 꺼져도 냄비 시간과 진행 상황이 그대로 이어져요.", comment: "Roadmap item detail: autosave")),
     ]}

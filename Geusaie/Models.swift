@@ -132,7 +132,7 @@ struct Recipe: Identifiable, Hashable {
 
 // MARK: - 지금까지 실제로 한 일
 
-struct CookState {
+struct CookState: Codable, Equatable {
     var now: Int = 0                        // 요리 시작 후 경과 초
     var startedAt: [String: Int] = [:]      // 그 일을 시작한 시각
     var doneAt: [String: Int] = [:]         // 끝낸 시각

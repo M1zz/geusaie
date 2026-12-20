@@ -22,8 +22,10 @@ enum ComebackReminder {
     /// 그날 권할 요리 번호 — 날짜마다 돌아가며, 이틀 연속 같은 요리가 나오지 않게.
     static func pick(on date: Date, count: Int, calendar: Calendar = .current) -> Int? {
         guard count > 0 else { return nil }
-        let day = calendar.ordinality(of: .day, in: .era, for: date) ?? 0
-        return day % count
+        // `ordinality(of: .day, in: .era)` 는 시간대를 따르지 않아 서울에서는 아침 9시까지 어제로 센다 — 자정끼리 날수를 센다.
+        let origin = calendar.startOfDay(for: Date(timeIntervalSinceReferenceDate: 0))
+        let day = calendar.dateComponents([.day], from: origin, to: calendar.startOfDay(for: date)).day ?? 0
+        return abs(day) % count
     }
 
     /// 켜져 있으면 앞으로 14일을 다시 채우고, 꺼져 있으면 지운다.

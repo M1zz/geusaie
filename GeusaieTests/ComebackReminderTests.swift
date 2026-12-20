@@ -15,6 +15,22 @@ final class ComebackReminderTests: XCTestCase {
                        calendar.date(from: DateComponents(year: 2026, month: 12, day: 19, hour: 17, minute: 30)))
     }
 
+    /// 날짜는 그 시간대의 자정에 넘어간다 — 하루 안에서는 몇 시든 같은 요리, 자정이 지나면 다음 요리.
+    func testPickTurnsOverAtLocalMidnight() {
+        for zone in ["Asia/Seoul", "America/Los_Angeles", "UTC"] {
+            var calendar = Calendar(identifier: .gregorian)
+            calendar.timeZone = TimeZone(identifier: zone)!
+            let midnight = calendar.date(from: DateComponents(year: 2026, month: 12, day: 20))!
+            func pick(_ minutes: Double) -> Int? {
+                ComebackReminder.pick(on: midnight.addingTimeInterval(minutes * 60), count: 4, calendar: calendar)
+            }
+            let today = pick(0)
+            for minutes in [1, 480, 600, 1020, 1439] as [Double] { XCTAssertEqual(pick(minutes), today, "\(zone) \(minutes)") }
+            XCTAssertNotEqual(pick(-1), today, zone)
+            XCTAssertNotEqual(pick(24 * 60), today, zone)
+        }
+    }
+
     func testNeverTheSameRecipeTwoDaysRunning() {
         var calendar = Calendar(identifier: .gregorian)
         calendar.timeZone = TimeZone(identifier: "Asia/Seoul")!

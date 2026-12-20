@@ -35,8 +35,16 @@ final class VoiceCue: ObservableObject {
 
     var isListening: Bool { state == .listening }
 
-    /// 사용자가 직접 껐는지 — 그렇다면 재개·복귀 때 저절로 다시 켜지 않는다
-    private(set) var userTurnedOff = false
+    /// 사용자가 직접 껐는지 — 그렇다면 재개·복귀 때도, 다음 요리에서도 저절로 다시 켜지 않는다.
+    /// 마지막에 고른 쪽을 기억한다(처음에는 켜는 쪽).
+    private(set) var userTurnedOff: Bool {
+        get { defaults.bool(forKey: Self.offKey) }
+        set { defaults.set(newValue, forKey: Self.offKey) }
+    }
+    static let offKey = "voice.turnedOff"
+    private let defaults: UserDefaults
+
+    init(defaults: UserDefaults = .standard) { self.defaults = defaults }
 
     func toggle() {
         if isListening {

@@ -20,7 +20,8 @@ import LeeoKit
 @MainActor
 final class CookSession: ObservableObject {
     /// 홈 화면의 진짜 세션 — Siri 가 앱을 열지 않고 시작하거나 남은 시간을 물을 때도 같은 것을 쓴다 (→ GeusaieShortcuts)
-    static let home = CookSession()
+    /// 앱이 꺼졌다 켜져도 하던 요리를 이어 간다 (→ SavedCook)
+    static let home = CookSession(saved: isDemoRun ? nil : .standard)
 
     @Published private(set) var recipe: Recipe?
     @Published private(set) var phase: Phase = .idle
@@ -46,6 +47,9 @@ final class CookSession: ObservableObject {
     var mirrorsToWatch = false
     private var lastAccrual = 0
     private var finishedAt: Int?
+    /// 하던 요리를 적어 두는 곳 — 홈 화면의 진짜 세션만. 미리보기 세션은 적지 않는다.
+    private let saved: UserDefaults?
+    private var lastSaved: SavedCook?
 
     /// 스크린샷용 데모 실행인가 — 이때는 알림을 걸지 않는다.
     /// (알림을 예약하면 권한 요청이 큐에 남아 팝업이 화면을 가린다)
@@ -57,7 +61,8 @@ final class CookSession: ObservableObject {
         #endif
     }
 
-    init() {
+    init(saved: UserDefaults? = nil) {
+        self.saved = saved
         ticker = Timer.publish(every: 0.5, on: .main, in: .common)
             .autoconnect()
             .sink { [weak self] date in self?.tick(date) }
@@ -65,6 +70,7 @@ final class CookSession: ObservableObject {
             UNUserNotificationCenter.current()
                 .requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in }
         }
+        restore()
     }
 
     // MARK: 시간
@@ -445,7 +451,10 @@ final class CookSession: ObservableObject {
 
     private func tick(_ date: Date) {
         now = date
-        defer { if mirrorsToWatch { CookRemote.shared.publish(watchSnapshot) } }
+        defer {
+            if mirrorsToWatch { CookRemote.shared.publish(watchSnapshot) }
+            save()
+        }
         guard case .running = phase, let recipe else { return }
         let e = elapsed
         state.now = e
@@ -484,6 +493,38 @@ final class CookSession: ObservableObject {
             AudioServicesPlaySystemSound(1005)
             haptic(.success)
             UIApplication.shared.isIdleTimerDisabled = false
+        }
+    }
+
+    // MARK: 이어 하기 — 앱이 꺼져도 냄비는 돈다
+    //
+    // 실제로 한 일(CookState)과 시작 시각만 적어 두면, 다시 켰을 때 화면이 꺼져 있던 사이처럼 따라잡는다.
+    // 바뀐 것이 있을 때만 쓰고, 요리가 끝나거나 나가면 지운다.
+
+    func save() {
+        guard let saved else { return }
+        let cook = SavedCook(recipe: recipe, phase: phase, state: state,
+                             interrupted: interrupted, lastAccrual: lastAccrual)
+        guard cook != lastSaved else { return }
+        lastSaved = cook
+        if let cook { cook.write(to: saved) } else { SavedCook.clear(saved) }
+    }
+
+    private func restore() {
+        guard let saved, let cook = SavedCook.read(from: saved),
+              let recipe = RecipeDB.all.first(where: { $0.id == cook.recipeID }) else { return }
+        self.recipe = recipe
+        state = cook.state
+        interrupted = cook.interrupted
+        lastAccrual = cook.lastAccrual
+        lastSaved = cook
+        if let startedAt = cook.startedAt {
+            phase = .running(startedAt: startedAt)
+            now = Date()
+            rescheduleNotifications()
+            UIApplication.shared.isIdleTimerDisabled = true
+        } else {
+            phase = .paused(elapsed: cook.state.now)
         }
     }
 
@@ -593,5 +634,56 @@ final class CookSession: ObservableObject {
 
     private func haptic(_ type: UINotificationFeedbackGenerator.FeedbackType) {
         UINotificationFeedbackGenerator().notificationOccurred(type)
+    }
+}
+
+// MARK: - 적어 둔 요리 한 장
+
+/// 돌고 있거나 멈춰 둔 요리. 시작 전 · 끝난 요리는 적지 않는다.
+struct SavedCook: Codable, Equatable {
+    private static let key = "cook.saved"
+    private static let writtenKey = "cook.savedAt"
+    /// 이보다 오래된 것은 이미 끝난 저녁이다 — 이어 하지 않고 지운다.
+    static let keeps: TimeInterval = 3 * 60 * 60
+
+    let recipeID: String
+    /// 돌고 있으면 시작 시각, 멈춰 두었으면 nil (그때까지 흐른 초는 state.now)
+    let startedAt: Date?
+    let state: CookState
+    let interrupted: Set<String>
+    let lastAccrual: Int
+
+    init?(recipe: Recipe?, phase: CookSession.Phase, state: CookState, interrupted: Set<String>, lastAccrual: Int) {
+        guard let recipe else { return nil }
+        var state = state
+        switch phase {
+        case .running(let startedAt): self.startedAt = startedAt; state.now = 0     // 시각은 startedAt 이 안다
+        case .paused(let elapsed): startedAt = nil; state.now = elapsed
+        default: return nil
+        }
+        recipeID = recipe.id
+        self.state = state
+        self.interrupted = interrupted
+        self.lastAccrual = lastAccrual
+    }
+
+    func write(to defaults: UserDefaults, at date: Date = Date()) {
+        defaults.set(try? JSONEncoder().encode(self), forKey: Self.key)
+        defaults.set(date, forKey: Self.writtenKey)
+    }
+
+    static func read(from defaults: UserDefaults, at now: Date = Date()) -> SavedCook? {
+        guard let data = defaults.data(forKey: key), let written = defaults.object(forKey: writtenKey) as? Date,
+              now.timeIntervalSince(written) < keeps,
+              let cook = try? JSONDecoder().decode(SavedCook.self, from: data) else {
+            clear(defaults)
+            return nil
+        }
+        return cook
+    }
+
+    static func clear(_ defaults: UserDefaults) {
+        defaults.removeObject(forKey: key)
+        defaults.removeObject(forKey: writtenKey)
     }
 }

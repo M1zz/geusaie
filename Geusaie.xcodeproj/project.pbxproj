@@ -50,6 +50,7 @@
 		B1000000000000000000A002 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A002 /* PaywallView.swift */; };
 		B20000000000000000000001 /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* PlanTests.swift */; };
 		CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */; };
+		C00C2E5E0000000000000001 /* CookResumeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00C2E5E0000000000000002 /* CookResumeTests.swift */; };
 		B5EC6D37B4CA8271E8F797CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BBB59664E8996FA2A530987 /* Foundation.framework */; };
 		C8882293AB2D976FF90E57AD /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E83D3BFB9A6AE9D99CDF579 /* LeeoKit */; };
 		D361B9AC4028C598BAEB63EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF4E9827BBA4CB743E6492BA /* Assets.xcassets */; };
@@ -164,6 +165,7 @@
 		F1000000000000000000A003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		F20000000000000000000001 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
 		16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
+		C00C2E5E0000000000000002 /* CookResumeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookResumeTests.swift; sourceTree = "<group>"; };
 		F200000000000000000000AA /* GeusaieTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeusaieTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF4E9827BBA4CB743E6492BA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -340,6 +342,7 @@
 			children = (
 				F20000000000000000000001 /* PlanTests.swift */,
 				16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */,
+				C00C2E5E0000000000000002 /* CookResumeTests.swift */,
 			);
 			path = GeusaieTests;
 			sourceTree = "<group>";
@@ -623,6 +626,7 @@
 			files = (
 				B20000000000000000000001 /* PlanTests.swift in Sources */,
 				CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */,
+				C00C2E5E0000000000000001 /* CookResumeTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1115,7 +1119,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.92.1;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
