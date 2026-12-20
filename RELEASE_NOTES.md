@@ -38,31 +38,31 @@ Smoother and more reliable overall
 沒做完的菜可以接著做
 整體更穩定、更流暢
 
-### App Store (ru)
+### App Store (Russian)
 
 Идея для ужина как раз ко времени готовки
 Продолжайте рецепт с того же места
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Una idea para la cena a la hora de cocinar
 Retoma la receta justo donde la dejaste
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Zur Kochzeit kommt eine Idee fürs Abendessen
 Koche genau da weiter, wo du warst
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Une idée de dîner à l'heure de cuisiner
 Reprenez la recette là où vous étiez
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Un'idea per cena all'ora di cucinare
 Riprendi la ricetta da dove eri rimasto
@@ -74,79 +74,79 @@ Uma ideia de jantar na hora de cozinhar
 Continue a receita de onde parou
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 แนะนำเมนูเย็นเมื่อถึงเวลาทำอาหาร
 ทำอาหารต่อจากขั้นตอนที่ค้างไว้ได้
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Gợi ý món tối vào giờ nấu ăn
 Nấu tiếp món đang làm dở
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Tip na večeři v době vaření
 Pokračujte v receptu tam, kde jste skončili
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Et tip til aftensmad når du skal lave mad
 Fortsæt opskriften hvor du slap
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Μια ιδέα για βραδινό την ώρα του μαγειρέματος
 Συνεχίστε τη συνταγή από εκεί που μείνατε
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Illallisvinkki ruoanlaiton aikaan
 Jatka reseptiä siitä, mihin jäit
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Ide makan malam saat waktunya memasak
 Lanjutkan resep dari langkah terakhir
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Et middagstips når det er tid for å lage mat
 Fortsett oppskriften der du slapp
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Een idee voor het avondeten rond kooktijd
 Ga verder met je recept waar je was
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Pomysł na kolację w porze gotowania
 Wróć do przepisu w tym samym miejscu
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Ett middagstips lagom till matlagningen
 Fortsätt receptet där du slutade
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Yemek vakti gelince akşam için bir öneri
 Tarife kaldığınız yerden devam edin
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 فكرة للعشاء عند وقت الطهي
 أكمل الوصفة من حيث توقفت
