@@ -1,5 +1,157 @@
 # 그사이에 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+저녁 준비할 때쯤 해 볼 요리를 권해 드려요
+하던 요리를 그대로 이어서 할 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+Get a dinner idea around cooking time
+Pick up a recipe right where you left off
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Get a dinner idea around cooking time
+Pick up a recipe right where you left off
+Smoother and more reliable overall
+
+### App Store (ja)
+
+夕食の支度どきに作りたい料理をおすすめします
+作りかけの料理をそのまま続けられます
+全体の安定性と動きを改善しました
+
+### App Store (zh-Hans)
+
+做晚饭的时候为你推荐一道菜
+没做完的菜可以接着做
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+做晚餐的時候為你推薦一道菜
+沒做完的菜可以接著做
+整體更穩定、更流暢
+
+### App Store (ru)
+
+Идея для ужина как раз ко времени готовки
+Продолжайте рецепт с того же места
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Una idea para la cena a la hora de cocinar
+Retoma la receta justo donde la dejaste
+Más estable y fluida en general
+
+### App Store (de)
+
+Zur Kochzeit kommt eine Idee fürs Abendessen
+Koche genau da weiter, wo du warst
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Une idée de dîner à l'heure de cuisiner
+Reprenez la recette là où vous étiez
+Plus stable et plus fluide
+
+### App Store (it)
+
+Un'idea per cena all'ora di cucinare
+Riprendi la ricetta da dove eri rimasto
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Uma ideia de jantar na hora de cozinhar
+Continue a receita de onde parou
+Mais estável e fluido no geral
+
+### App Store (th)
+
+แนะนำเมนูเย็นเมื่อถึงเวลาทำอาหาร
+ทำอาหารต่อจากขั้นตอนที่ค้างไว้ได้
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Gợi ý món tối vào giờ nấu ăn
+Nấu tiếp món đang làm dở
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Tip na večeři v době vaření
+Pokračujte v receptu tam, kde jste skončili
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Et tip til aftensmad når du skal lave mad
+Fortsæt opskriften hvor du slap
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Μια ιδέα για βραδινό την ώρα του μαγειρέματος
+Συνεχίστε τη συνταγή από εκεί που μείνατε
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Illallisvinkki ruoanlaiton aikaan
+Jatka reseptiä siitä, mihin jäit
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Ide makan malam saat waktunya memasak
+Lanjutkan resep dari langkah terakhir
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Et middagstips når det er tid for å lage mat
+Fortsett oppskriften der du slapp
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Een idee voor het avondeten rond kooktijd
+Ga verder met je recept waar je was
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Pomysł na kolację w porze gotowania
+Wróć do przepisu w tym samym miejscu
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Ett middagstips lagom till matlagningen
+Fortsätt receptet där du slutade
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Yemek vakti gelince akşam için bir öneri
+Tarife kaldığınız yerden devam edin
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+فكرة للعشاء عند وقت الطهي
+أكمل الوصفة من حيث توقفت
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)
