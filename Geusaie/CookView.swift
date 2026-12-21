@@ -235,6 +235,16 @@ struct CookView: View {
                 .frame(maxWidth: .infinity, alignment: .center)
                 .padding(.top, 2)
         }
+        // 친구에게 이 레시피 보내기 — 앱 없이 단계 타이머로 따라 만드는 링크 (→ ClipInvite.swift). 무료 레시피만.
+        if let invite = ClipInvite(recipe: recipe) {
+            ShareLink(item: invite.url, message: Text("이 요리 같이 만들어 봐요")) {
+                Label("친구에게 이 레시피 보내기", systemImage: "square.and.arrow.up")
+                    .font(.footnote.weight(.semibold))
+            }
+            .tint(Theme.terracotta)
+            .frame(maxWidth: .infinity, alignment: .center)
+            .padding(.top, 4)
+        }
     }
 
     // MARK: 상단 바 — 이름 · 진행 시간 · 완성 예정 시각
