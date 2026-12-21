@@ -17,18 +17,20 @@ struct GeusaieOnboardingView: View {
         /// nil 이면 앱 아이콘의 두 링
         let symbol: String?
         let tint: Color
+        /// 위에 까는 사진(에셋 이름)
+        let photo: String
         let title: LocalizedStringKey
         let body: LocalizedStringKey
     }
 
     private let pages: [Page] = [
-        Page(id: 0, symbol: nil, tint: Theme.terracotta,
+        Page(id: 0, symbol: nil, tint: Theme.terracotta, photo: "OnboardingPot",
              title: "냄비 두 개를 한 화면에",
              body: "면 삶는 그사이에 소스까지. 냄비마다 무엇을 하는 중인지, 얼마나 남았는지 따로 보여 드려요."),
-        Page(id: 1, symbol: "exclamationmark.triangle.fill", tint: Theme.terracotta,
+        Page(id: 1, symbol: "exclamationmark.triangle.fill", tint: Theme.terracotta, photo: "OnboardingPan",
              title: "색이 곧 급한 정도",
              body: "빨강은 미루면 면이 퍼지거나 타는 일이에요. 초록은 도마 일이라 손이 빌 때 천천히 하면 돼요."),
-        Page(id: 2, symbol: "mic.fill", tint: Theme.green,
+        Page(id: 2, symbol: "mic.fill", tint: Theme.green, photo: "RecipeTomatoCream",
              title: "다 했으면 \"다음\"",
              body: "버튼을 누르거나, 손이 젖었으면 \"다음\"이라고 말하세요. 냄비가 다 되면 알림으로 알려 드려요."),
     ]
@@ -75,32 +77,47 @@ struct GeusaieOnboardingView: View {
     private func pageView(_ p: Page) -> some View {
         VStack(spacing: 20) {
             Spacer(minLength: 0)
-            Group {
-                if let symbol = p.symbol {
-                    Image(systemName: symbol)
-                        .font(.system(size: 56, weight: .bold))
-                        .foregroundStyle(p.tint)
-                } else {
-                    BrandMark(gap: Theme.card).frame(width: 76)
-                }
-            }
-            .frame(width: 120, height: 120)
-            .background(Circle().fill(Theme.card))
-            .accessibilityHidden(true)
-            Text(p.title)
-                .font(.title2.weight(.heavy))
-                .foregroundStyle(Theme.ink)
-                .multilineTextAlignment(.center)
-            Text(p.body)
-                .font(.body)
-                .foregroundStyle(Theme.inkSoft)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
+            // 사진 아래 끝에 아이콘을 반쯤 걸친다. 글자가 커지면 사진이 먼저 줄어든다.
+            RecipePhoto(name: p.photo)
+                .frame(minHeight: 90, maxHeight: 230)
+                .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                .padding(.bottom, 50)
+                .overlay(alignment: .bottom) { badge(p) }
+                .padding(.horizontal, -12)
+            pageText(p)
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 32)
         .padding(.bottom, 40)
         .accessibilityElement(children: .combine)
+    }
+
+    private func badge(_ p: Page) -> some View {
+        Group {
+            if let symbol = p.symbol {
+                Image(systemName: symbol)
+                    .font(.system(size: 46, weight: .bold))
+                    .foregroundStyle(p.tint)
+            } else {
+                BrandMark(gap: Theme.card).frame(width: 64)
+            }
+        }
+        .frame(width: 100, height: 100)
+        .background(Circle().fill(Theme.card))
+        .overlay(Circle().stroke(Theme.cream, lineWidth: 4))
+        .accessibilityHidden(true)
+    }
+
+    @ViewBuilder private func pageText(_ p: Page) -> some View {
+        Text(p.title)
+            .font(.title2.weight(.heavy))
+            .foregroundStyle(Theme.ink)
+            .multilineTextAlignment(.center)
+        Text(p.body)
+            .font(.body)
+            .foregroundStyle(Theme.inkSoft)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     private func finish(skipped: Bool) {

@@ -588,6 +588,11 @@ struct NowStrip: View {
                     }
                 }
             } else if session.phase == .done {
+                if let photo = session.recipe?.photo {
+                    RecipePhoto(name: photo)
+                        .frame(height: hero ? 280 : 150)
+                        .clipShape(RoundedRectangle(cornerRadius: hero ? 18 : 12, style: .continuous))
+                }
                 header("지금 할 일")
                 Text("완성됐어요 🍴 접시에 담으세요")
                     .font(titleFont)

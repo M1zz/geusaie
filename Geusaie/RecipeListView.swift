@@ -260,34 +260,39 @@ struct RecipeCard: View {
     let onStart: () -> Void
 
     var body: some View {
+        let shape = RoundedRectangle(cornerRadius: 20, style: .continuous)
         Button(action: onStart) {
-            HStack(spacing: 14) {
-                Text(recipe.emoji).font(.system(size: 40))
-
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(recipe.name)
-                        .font(.title3.weight(.heavy))
-                        .foregroundStyle(Theme.ink)
-                    // 고를 때는 분 단위면 충분하다
-                    Text(recipe.summary)
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(Theme.inkSoft)
+            VStack(spacing: 0) {
+                if let photo = recipe.photo {
+                    RecipePhoto(name: photo).frame(height: 132)
                 }
+                HStack(spacing: 14) {
+                    if recipe.photo == nil {
+                        Text(recipe.emoji).font(.system(size: 40))
+                    }
 
-                Spacer(minLength: 8)
-                Image(systemName: locked ? "lock.circle.fill" : "play.circle.fill")
-                    .font(.title)
-                    .foregroundStyle(locked ? Theme.inkSoft : Theme.terracotta)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(recipe.name)
+                            .font(.title3.weight(.heavy))
+                            .foregroundStyle(Theme.ink)
+                        // 고를 때는 분 단위면 충분하다
+                        Text(recipe.summary)
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(Theme.inkSoft)
+                    }
+
+                    Spacer(minLength: 8)
+                    Image(systemName: locked ? "lock.circle.fill" : "play.circle.fill")
+                        .font(.title)
+                        .foregroundStyle(locked ? Theme.inkSoft : Theme.terracotta)
+                }
+                .padding(18)
             }
-            .padding(18)
-            .background(
-                RoundedRectangle(cornerRadius: 20, style: .continuous)
-                    .fill(Theme.card)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 20, style: .continuous)
-                            .stroke(isSelected ? Theme.terracotta : Theme.cardBorder,
-                                    lineWidth: isSelected ? 2.5 : 1)
-                    )
+            .background(Theme.card)
+            .clipShape(shape)
+            .overlay(
+                shape.stroke(isSelected ? Theme.terracotta : Theme.cardBorder,
+                             lineWidth: isSelected ? 2.5 : 1)
             )
         }
         .buttonStyle(.plain)
@@ -316,10 +321,24 @@ struct RecipePreviewPane: View {
             Theme.cream.ignoresSafeArea()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("\(recipe.emoji) \(recipe.name)")
-                        .font(.title2.weight(.heavy))
-                        .foregroundStyle(Theme.ink)
-                        .accessibilityAddTraits(.isHeader)
+                    if let photo = recipe.photo {
+                        RecipePhoto(name: photo)
+                            .frame(height: 180)
+                            .overlay(alignment: .bottom) { RecipePhoto.shade }
+                            .overlay(alignment: .bottomLeading) {
+                                Text(recipe.name)
+                                    .font(.title2.weight(.heavy))
+                                    .foregroundStyle(.white)
+                                    .padding(16)
+                                    .accessibilityAddTraits(.isHeader)
+                            }
+                            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                    } else {
+                        Text("\(recipe.emoji) \(recipe.name)")
+                            .font(.title2.weight(.heavy))
+                            .foregroundStyle(Theme.ink)
+                            .accessibilityAddTraits(.isHeader)
+                    }
                     if preview.recipe == recipe {
                         GanttTimeline(recipe: recipe, session: preview)
                         StepChecklist(recipe: recipe, session: preview)
@@ -338,5 +357,43 @@ struct RecipePreviewPane: View {
             .background(Theme.cream)
         }
         .onChange(of: recipe, initial: true) { _, recipe in preview.prepare(recipe) }
+    }
+}
+
+// MARK: - 요리 사진
+//
+// 다 된 접시를 먼저 보여 준다 — 고르는 순간 '이걸 만들고 싶다'가 생기게.
+// 사진은 꾸밈이라 읽지 않는다. 출처는 docs/engineering/photo-credits.md.
+
+extension Recipe {
+    /// 다 된 접시 사진(에셋 이름). 사진이 없는 요리는 nil — 이모지로 그린다.
+    var photo: String? {
+        switch id {
+        case "aglio-olio":     "RecipeAglioOlio"
+        case "tomato-cream":   "RecipeTomatoCream"
+        case "kimchi-stew":    "RecipeKimchiStew"
+        case "doenjang-stew":  "RecipeDoenjangStew"
+        default:               nil
+        }
+    }
+}
+
+/// 주어진 틀을 가득 채우는 사진. 높이는 쓰는 쪽이 정한다.
+struct RecipePhoto: View {
+    let name: String
+
+    var body: some View {
+        Color.clear
+            .overlay { Image(name).resizable().scaledToFill() }
+            .clipped()
+            .accessibilityHidden(true)
+    }
+
+    /// 사진 위 흰 글자가 밝은 접시 위에서도 읽히게 아래쪽을 어둡게
+    static var shade: some View {
+        LinearGradient(stops: [.init(color: .clear, location: 0.35),
+                               .init(color: .black.opacity(0.45), location: 0.65),
+                               .init(color: .black.opacity(0.8), location: 1)],
+                       startPoint: .top, endPoint: .bottom)
     }
 }
