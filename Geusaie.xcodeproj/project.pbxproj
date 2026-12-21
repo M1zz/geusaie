@@ -7,29 +7,37 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		015480F437FE1BF743D7D090 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* Theme.swift */; };
 		05F44E5DBE8A07C7B8AA9DF1 /* CookSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF7CE2435BE7B7F293B06CF /* CookSnapshot.swift */; };
 		12F1EC57169641C11D7F6381 /* GeusaieWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A5F8F0CD5FD1B0016F08BD14 /* GeusaieWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		16B1B65081E409028AA37A5C /* GeusaieWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		1DF7B9EB4BF6E5D028FE2528 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 26D51AFF77E5E68F595483F0 /* Localizable.xcstrings */; };
+		233B0BC8E2C7637E94233541 /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364EF54AB32074A4FC6F1C06 /* ClipInvite.swift */; };
+		27EBD8B518C2816CE3A88515 /* Recipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* Recipes.swift */; };
 		28CD368085287B3952AF7526 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D3117B1523FCDF8808652AE7 /* AppIcon.icon */; };
 		319D864818BE22E46FDCD9BA /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DD445A049EB1B94CA9E3887B /* Localizable.xcstrings */; };
 		373E40F956619E3D9C5604F8 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C67A9E5A1D1A4695D3C922 /* WatchLink.swift */; };
 		394D3FFEFB3BDB2E4CF7B917 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E4468F4E2E28D4684DE3DAA1 /* InfoPlist.xcstrings */; };
 		3DCB27865DC5DC9E0F18F04D /* CookSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF7CE2435BE7B7F293B06CF /* CookSnapshot.swift */; };
+		43A6B1DDCF94162F8E19F3EA /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364EF54AB32074A4FC6F1C06 /* ClipInvite.swift */; };
 		460F86B2579E0EE370382664 /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE4D33D4016BDDD78972A6B /* WatchStore.swift */; };
+		462CAE8D1F98958EBEA26948 /* ClipLocale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 385E19659E1309F09EF03730 /* ClipLocale.swift */; };
 		4896F8EBD6975F02F566F5E3 /* NextStepIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B44D223BB00DE08F1BFAA313 /* NextStepIntent.swift */; };
 		4A8C1394C3E64795B61F47F8 /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE4D33D4016BDDD78972A6B /* WatchStore.swift */; };
 		53B99B854C9BE8D3DE80904F /* PotComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3180BE3D7DAEC075EB555710 /* PotComplication.swift */; };
+		5AACE19AD05999D0806F519A /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7686352BF0739F5ACDA1F358 /* InfoPlist.xcstrings */; };
+		5D73876463856D8782ED78EE /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 26D51AFF77E5E68F595483F0 /* Localizable.xcstrings */; };
+		5E40D461C4A40BAAEDF63BA4 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D3117B1523FCDF8808652AE7 /* AppIcon.icon */; };
 		6BA8B303ADF68B2727E7F673 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DD445A049EB1B94CA9E3887B /* Localizable.xcstrings */; };
 		773CF4E3A25409747371D0E0 /* GeusaieWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B1131D44783EDC2BB08231 /* GeusaieWatchApp.swift */; };
 		778274A66092B3FED678B0EA /* GeusaieSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05DD843F6ACC6C0369F60ABD /* GeusaieSpec.swift */; };
 		7C14D1CC6EEB94745629E0C1 /* CookSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF7CE2435BE7B7F293B06CF /* CookSnapshot.swift */; };
 		86B93E329CC8EE8051262967 /* WatchDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862C42175C3F6C8EBE2FB27C /* WatchDemo.swift */; };
 		8C89B34B00635260EAA5D96B /* CookRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7835BF2E066785435900BFC5 /* CookRemote.swift */; };
-		B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */; };
-		B38637E5BB1B556278FE7901 /* RecipeSpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */; };
+		96B862CF92CD6C0E9539225A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BBB59664E8996FA2A530987 /* Foundation.framework */; };
 		A17C0DE00000000000000002 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000001 /* InfoPlist.xcstrings */; };
 		A17C0DE00000000000000004 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A17C0DE00000000000000003 /* AppShortcuts.xcstrings */; };
+		AE6F2F651637D90DB75921B1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DD63CDD6B425F8494A642FBB /* PrivacyInfo.xcprivacy */; };
 		B00000000000000000000001 /* GeusaieApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* GeusaieApp.swift */; };
 		B00000000000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* Theme.swift */; };
 		B00000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* Models.swift */; };
@@ -49,13 +57,20 @@
 		B1000000000000000000A001 /* GeusaiePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A001 /* GeusaiePro.swift */; };
 		B1000000000000000000A002 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000A002 /* PaywallView.swift */; };
 		B20000000000000000000001 /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* PlanTests.swift */; };
-		CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */; };
-		C00C2E5E0000000000000001 /* CookResumeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00C2E5E0000000000000002 /* CookResumeTests.swift */; };
+		B38637E5BB1B556278FE78BA /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */; };
+		B38637E5BB1B556278FE7901 /* RecipeSpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */; };
 		B5EC6D37B4CA8271E8F797CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BBB59664E8996FA2A530987 /* Foundation.framework */; };
+		BD4AF8322E2DFE389C5EE784 /* GeusaieClipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF5FF0F39B6CC89937291A3 /* GeusaieClipApp.swift */; };
+		C00C2E5E0000000000000001 /* CookResumeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00C2E5E0000000000000002 /* CookResumeTests.swift */; };
+		C0E548C9B85E52D41B5D52E0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* Assets.xcassets */; };
+		C884CDECF2077AF2ED58CCFE /* GeusaieClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = CFAFF12D7B21914DF28ACAD2 /* GeusaieClip.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C8882293AB2D976FF90E57AD /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E83D3BFB9A6AE9D99CDF579 /* LeeoKit */; };
+		CA57461A641B7F527072A79C /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* Models.swift */; };
+		CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */; };
 		D361B9AC4028C598BAEB63EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF4E9827BBA4CB743E6492BA /* Assets.xcassets */; };
 		E458BB7F77B5F2F6B8D2B1CE /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D0ED7BD55AB3F8533FF9B93B /* AppShortcuts.xcstrings */; };
 		E6916DFAAA09F8527EB64F18 /* GeusaieRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8467633B3CFB82B2ED926B /* GeusaieRoadmap.swift */; };
+		EF7B5A4A38BB46265CB5217D /* ClipInviteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71F8261614E75251DCB7E86D /* ClipInviteTests.swift */; };
 		F14CCCECA2853E5FB025739C /* KitchenStandBody.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */; };
 /* End PBXBuildFile section */
 
@@ -73,6 +88,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 16AA4084FB5FF4F7EF3BB605;
 			remoteInfo = GeusaieWatchWidget;
+		};
+		8C2A269246AF0E882C378166 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D00000000000000000000002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7635DBDCE790F0FA4EDFA922;
+			remoteInfo = GeusaieClip;
 		};
 		C1F726D0CDB25635A80ED345 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -113,21 +135,36 @@
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		850078F4B0D1B611C09D45C3 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				C884CDECF2077AF2ED58CCFE /* GeusaieClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		05DD843F6ACC6C0369F60ABD /* GeusaieSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeusaieSpec.swift; sourceTree = "<group>"; };
+		16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
+		18184534BDE918F79B5A6405 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		26D51AFF77E5E68F595483F0 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		3180BE3D7DAEC075EB555710 /* PotComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PotComplication.swift; sourceTree = "<group>"; };
 		32D5F9CF9381E980E3FB89EF /* GeusaieWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieWatch.entitlements; sourceTree = "<group>"; };
+		364EF54AB32074A4FC6F1C06 /* ClipInvite.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipInvite.swift; sourceTree = "<group>"; };
+		385E19659E1309F09EF03730 /* ClipLocale.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipLocale.swift; sourceTree = "<group>"; };
 		4FF7CE2435BE7B7F293B06CF /* CookSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookSnapshot.swift; sourceTree = "<group>"; };
 		58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GeusaieWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6BE4D33D4016BDDD78972A6B /* WatchStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchStore.swift; sourceTree = "<group>"; };
 		6C8467633B3CFB82B2ED926B /* GeusaieRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeusaieRoadmap.swift; sourceTree = "<group>"; };
 		71E2EB2F07DDFD9C6DFAF8C9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		71F8261614E75251DCB7E86D /* ClipInviteTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipInviteTests.swift; sourceTree = "<group>"; };
+		7686352BF0739F5ACDA1F358 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		7835BF2E066785435900BFC5 /* CookRemote.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookRemote.swift; sourceTree = "<group>"; };
-		C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
-		C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeSpotlight.swift; sourceTree = "<group>"; };
 		78C67A9E5A1D1A4695D3C922 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
 		7BBB59664E8996FA2A530987 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		80C39DA2307ACC9DA18D17FD /* GeusaieWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieWatchWidget.entitlements; sourceTree = "<group>"; };
@@ -137,11 +174,18 @@
 		A17C0DE00000000000000003 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		A5F8F0CD5FD1B0016F08BD14 /* GeusaieWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeusaieWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B44D223BB00DE08F1BFAA313 /* NextStepIntent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NextStepIntent.swift; sourceTree = "<group>"; };
+		C00C2E5E0000000000000002 /* CookResumeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookResumeTests.swift; sourceTree = "<group>"; };
+		C189D79E0EDC210E218DEC94 /* GeusaieClip.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GeusaieClip.entitlements; sourceTree = "<group>"; };
 		C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenStandBody.swift; sourceTree = "<group>"; };
+		C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeSpotlight.swift; sourceTree = "<group>"; };
+		C89DE60F39CC93DB2B282F76 /* ComebackReminder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		CB09167860D9ABAB683DAEA6 /* GeusaieUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeusaieUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFAFF12D7B21914DF28ACAD2 /* GeusaieClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeusaieClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0ED7BD55AB3F8533FF9B93B /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		D3117B1523FCDF8808652AE7 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		DD445A049EB1B94CA9E3887B /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		DD63CDD6B425F8494A642FBB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DDF5FF0F39B6CC89937291A3 /* GeusaieClipApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeusaieClipApp.swift; sourceTree = "<group>"; };
 		E4468F4E2E28D4684DE3DAA1 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		F00000000000000000000001 /* GeusaieApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeusaieApp.swift; sourceTree = "<group>"; };
 		F00000000000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -164,8 +208,6 @@
 		F1000000000000000000A002 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		F1000000000000000000A003 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		F20000000000000000000001 /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
-		16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
-		C00C2E5E0000000000000002 /* CookResumeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookResumeTests.swift; sourceTree = "<group>"; };
 		F200000000000000000000AA /* GeusaieTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeusaieTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF4E9827BBA4CB743E6492BA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -203,6 +245,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DE9B9B0D4DA8526E41ED379A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96B862CF92CD6C0E9539225A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E00000000000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -221,6 +271,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		3142BF6FB19B2A66CE34F0B2 /* GeusaieClip */ = {
+			isa = PBXGroup;
+			children = (
+				DDF5FF0F39B6CC89937291A3 /* GeusaieClipApp.swift */,
+				385E19659E1309F09EF03730 /* ClipLocale.swift */,
+				7686352BF0739F5ACDA1F358 /* InfoPlist.xcstrings */,
+				DD63CDD6B425F8494A642FBB /* PrivacyInfo.xcprivacy */,
+				18184534BDE918F79B5A6405 /* Info.plist */,
+				C189D79E0EDC210E218DEC94 /* GeusaieClip.entitlements */,
+			);
+			name = GeusaieClip;
+			path = GeusaieClip;
+			sourceTree = "<group>";
+		};
 		46F2BA505106FF425E0F687A /* GeusaieWatchWidget */ = {
 			isa = PBXGroup;
 			children = (
@@ -286,6 +350,7 @@
 				927FEB7FD8E7F4CD433D94C8 /* GeusaieWatch */,
 				46F2BA505106FF425E0F687A /* GeusaieWatchWidget */,
 				81CDD04AE3D1524A46A2D1AB /* GeusaieUITests */,
+				3142BF6FB19B2A66CE34F0B2 /* GeusaieClip */,
 			);
 			sourceTree = "<group>";
 		};
@@ -321,6 +386,7 @@
 				C89DE60F39CC93DB2B282F01 /* RecipeSpotlight.swift */,
 				C3B994DCCFCB272F4C17E0CB /* KitchenStandBody.swift */,
 				D3117B1523FCDF8808652AE7 /* AppIcon.icon */,
+				364EF54AB32074A4FC6F1C06 /* ClipInvite.swift */,
 			);
 			path = Geusaie;
 			sourceTree = "<group>";
@@ -333,6 +399,7 @@
 				A5F8F0CD5FD1B0016F08BD14 /* GeusaieWatch.app */,
 				58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */,
 				CB09167860D9ABAB683DAEA6 /* GeusaieUITests.xctest */,
+				CFAFF12D7B21914DF28ACAD2 /* GeusaieClip.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -343,6 +410,7 @@
 				F20000000000000000000001 /* PlanTests.swift */,
 				16E80067BEF9E8C96DD01167 /* ComebackReminderTests.swift */,
 				C00C2E5E0000000000000002 /* CookResumeTests.swift */,
+				71F8261614E75251DCB7E86D /* ClipInviteTests.swift */,
 			);
 			path = GeusaieTests;
 			sourceTree = "<group>";
@@ -375,6 +443,23 @@
 			productReference = 58565FAF82A6E46770DA501C /* GeusaieWatchWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
+		7635DBDCE790F0FA4EDFA922 /* GeusaieClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 745CC3ECD8D545D9C2D2AE12 /* Build configuration list for PBXNativeTarget "GeusaieClip" */;
+			buildPhases = (
+				4EB0B55509566DEE0703E2B6 /* Sources */,
+				DE9B9B0D4DA8526E41ED379A /* Frameworks */,
+				972AF9951B638452E616D97B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GeusaieClip;
+			productName = GeusaieClip;
+			productReference = CFAFF12D7B21914DF28ACAD2 /* GeusaieClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
 		C59B711D7EEBADE0D9FDAEE8 /* GeusaieUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = ACFD18952FC93E731A657DC2 /* Build configuration list for PBXNativeTarget "GeusaieUITests" */;
@@ -404,11 +489,13 @@
 				E00000000000000000000002 /* Frameworks */,
 				E00000000000000000000003 /* Resources */,
 				1DE7528F5E0577D5D1CDE64A /* Embed Watch Content */,
+				850078F4B0D1B611C09D45C3 /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				3A7279AD38F0DF29BBD1122D /* PBXTargetDependency */,
+				EBCCA7BCF6EE11784C73766C /* PBXTargetDependency */,
 			);
 			name = Geusaie;
 			packageProductDependencies = (
@@ -519,6 +606,7 @@
 				DB007E8A1F77183A4F5887BB /* GeusaieWatch */,
 				16AA4084FB5FF4F7EF3BB605 /* GeusaieWatchWidget */,
 				C59B711D7EEBADE0D9FDAEE8 /* GeusaieUITests */,
+				7635DBDCE790F0FA4EDFA922 /* GeusaieClip */,
 			);
 		};
 /* End PBXProject section */
@@ -547,6 +635,18 @@
 				6BA8B303ADF68B2727E7F673 /* Localizable.xcstrings in Resources */,
 				394D3FFEFB3BDB2E4CF7B917 /* InfoPlist.xcstrings in Resources */,
 				E458BB7F77B5F2F6B8D2B1CE /* AppShortcuts.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		972AF9951B638452E616D97B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AACE19AD05999D0806F519A /* InfoPlist.xcstrings in Resources */,
+				AE6F2F651637D90DB75921B1 /* PrivacyInfo.xcprivacy in Resources */,
+				C0E548C9B85E52D41B5D52E0 /* Assets.xcassets in Resources */,
+				5E40D461C4A40BAAEDF63BA4 /* AppIcon.icon in Resources */,
+				5D73876463856D8782ED78EE /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -580,6 +680,19 @@
 				53B99B854C9BE8D3DE80904F /* PotComplication.swift in Sources */,
 				7C14D1CC6EEB94745629E0C1 /* CookSnapshot.swift in Sources */,
 				4A8C1394C3E64795B61F47F8 /* WatchStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4EB0B55509566DEE0703E2B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD4AF8322E2DFE389C5EE784 /* GeusaieClipApp.swift in Sources */,
+				462CAE8D1F98958EBEA26948 /* ClipLocale.swift in Sources */,
+				43A6B1DDCF94162F8E19F3EA /* ClipInvite.swift in Sources */,
+				CA57461A641B7F527072A79C /* Models.swift in Sources */,
+				27EBD8B518C2816CE3A88515 /* Recipes.swift in Sources */,
+				015480F437FE1BF743D7D090 /* Theme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -617,6 +730,7 @@
 				B38637E5BB1B556278FE7901 /* RecipeSpotlight.swift in Sources */,
 				F14CCCECA2853E5FB025739C /* KitchenStandBody.swift in Sources */,
 				05F44E5DBE8A07C7B8AA9DF1 /* CookSnapshot.swift in Sources */,
+				233B0BC8E2C7637E94233541 /* ClipInvite.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -627,6 +741,7 @@
 				B20000000000000000000001 /* PlanTests.swift in Sources */,
 				CD05AAE784524FA8FAC5DD99 /* ComebackReminderTests.swift in Sources */,
 				C00C2E5E0000000000000001 /* CookResumeTests.swift in Sources */,
+				EF7B5A4A38BB46265CB5217D /* ClipInviteTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -669,6 +784,13 @@
 			target = D00000000000000000000001 /* Geusaie */;
 			targetProxy = D20000000000000000000002 /* PBXContainerItemProxy */;
 		};
+		EBCCA7BCF6EE11784C73766C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GeusaieClip;
+			platformFilter = ios;
+			target = 7635DBDCE790F0FA4EDFA922 /* GeusaieClip */;
+			targetProxy = 8C2A269246AF0E882C378166 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
@@ -698,6 +820,43 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		3ACECFEB5B5B539E8690550B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = GeusaieClip/GeusaieClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeusaieClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "그사이에";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2026.52.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.geusaie.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -780,6 +939,44 @@
 				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		975711D68C617FE093E36471 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = GeusaieClip/GeusaieClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeusaieClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "그사이에";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2026.52.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.geusaie.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -1057,6 +1254,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		745CC3ECD8D545D9C2D2AE12 /* Build configuration list for PBXNativeTarget "GeusaieClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				975711D68C617FE093E36471 /* Release */,
+				3ACECFEB5B5B539E8690550B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A00000000000000000000005 /* Build configuration list for PBXProject "Geusaie" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

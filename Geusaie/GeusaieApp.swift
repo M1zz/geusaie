@@ -54,7 +54,18 @@ struct GeusaieApp: App {
                 .foldAware()
                 // 숫자는 0-9 로 (아랍어에서 ١٢٣ 과 섞이지 않게 → Locale.app)
                 .environment(\.locale, .app)
+                // 친구가 보낸 레시피 링크 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다. 앱 클립에서 만들다 앱을 깔았으면 처음 열 때 꺼낸다.
+                .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+                    if let invite = ClipInvite(url: activity.webpageURL) { open(invite) }
+                }
+                .task { if let invite = ClipInvite.takeFromClip() { open(invite) } }
         }
+    }
+
+    /// 단축어 · 검색과 같은 길로 그 요리의 조리 화면을 연다 (→ RecipeRouter). 링크로 연 요리는 무료 레시피다.
+    private func open(_ invite: ClipInvite) {
+        RecipeRouter.shared.opensFree = true
+        RecipeRouter.shared.pendingRecipeID = invite.recipeID
     }
 }
 
