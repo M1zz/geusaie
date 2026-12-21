@@ -92,6 +92,8 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<GeusaieSpec>()
             // 개발자 응원하기 - 판매 중인 팁이 있어야 선다. 아무것도 열지 않는다 (→ GeusaieTipJar.swift)
             LeeoTipJarLink<GeusaieSpec>(tipJar: purchases.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
