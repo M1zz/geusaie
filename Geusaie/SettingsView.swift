@@ -68,10 +68,13 @@ struct SettingsView: View {
     private var proSection: some View {
         Section {
             if purchases.isPro {
-                Label {
-                    Text("그사이에 Pro 사용 중")
-                } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(Theme.green)
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<GeusaieSpec> {
+                    Label {
+                        Text("그사이에 Pro 사용 중")
+                    } icon: {
+                        Image(systemName: "checkmark.seal.fill").foregroundStyle(Theme.green)
+                    }
                 }
             } else {
                 Button {
@@ -92,8 +95,6 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<GeusaieSpec>()
             // 개발자 응원하기 - 판매 중인 팁이 있어야 선다. 아무것도 열지 않는다 (→ GeusaieTipJar.swift)
             LeeoTipJarLink<GeusaieSpec>(tipJar: purchases.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
