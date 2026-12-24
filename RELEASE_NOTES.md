@@ -1,5 +1,157 @@
 # 그사이에 릴리즈 노트
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+앱이 없는 친구도 링크로 레시피를 따라 만들어요
+실제 사진을 더해 화면이 더 생생해졌어요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+Friends can cook your recipe from a link, no app
+Real photos make every screen feel more alive
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+Friends can cook your recipe from a link, no app
+Real photos make every screen feel more alive
+Plus and Pro members get a card in Settings
+
+### App Store (ja)
+
+アプリがない友だちもリンクからレシピを作れます
+本物の写真を加え、画面がより生き生きしました
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (zh-Hans)
+
+朋友没装应用，也能通过链接照着食谱做
+加入真实照片，画面更生动
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+朋友沒裝 App，也能透過連結照著食譜做
+加入真實照片，畫面更生動
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (Russian)
+
+Друзья готовят ваш рецепт по ссылке без приложения
+Настоящие фото сделали экраны живее
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+Tus amigos cocinan tu receta con un enlace, sin app
+Fotos reales para pantallas con más vida
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Freunde kochen dein Rezept per Link, ohne App
+Echte Fotos machen die Ansichten lebendiger
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Vos amis cuisinent votre recette par lien, sans app
+De vraies photos pour des écrans plus vivants
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Gli amici cucinano la tua ricetta da un link
+Foto vere per schermate più vive
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+Amigos fazem sua receita por um link, sem o app
+Fotos reais deixam as telas mais vivas
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+เพื่อนที่ไม่มีแอปก็ทำตามสูตรจากลิงก์ได้
+เพิ่มภาพถ่ายจริง ให้หน้าจอดูมีชีวิตชีวาขึ้น
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Bạn bè nấu theo công thức qua liên kết, không cần app
+Thêm ảnh thật, màn hình sống động hơn
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+Přátelé uvaří váš recept z odkazu i bez aplikace
+Skutečné fotky oživily obrazovky
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Venner kan lave din opskrift via link uden appen
+Ægte fotos giver mere liv på skærmen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Οι φίλοι φτιάχνουν τη συνταγή σου με σύνδεσμο
+Αληθινές φωτογραφίες, πιο ζωντανές οθόνες
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Ystävät kokkaavat reseptisi linkistä ilman appia
+Aidot valokuvat tuovat näkymiin eloa
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Teman bisa memasak resepmu lewat tautan tanpa app
+Foto asli membuat layar terasa lebih hidup
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Venner kan lage oppskriften din via lenke uten appen
+Ekte bilder gir mer liv på skjermen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Vrienden koken je recept via een link, zonder app
+Echte foto's maken elk scherm levendiger
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+Znajomi ugotują Twój przepis z linku, bez aplikacji
+Prawdziwe zdjęcia ożywiły ekrany
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Vänner lagar ditt recept via länk, utan appen
+Riktiga foton ger mer liv åt skärmen
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Uygulaması olmayan da tarifinizi bağlantıyla yapar
+Gerçek fotoğraflarla ekranlar daha canlı
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic)
+
+يطبخ أصدقاؤك وصفتك من رابط دون التطبيق
+صور حقيقية تجعل الشاشات أكثر حيوية
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)

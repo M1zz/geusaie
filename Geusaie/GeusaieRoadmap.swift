@@ -18,7 +18,7 @@ import LeeoKit
 extension GeusaieSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 만드는 중 · 다음에 만들어요
-        .init(id: "recipe.clip", status: .building,
+        .init(id: "recipe.clip", status: .shipped("2026.52.2"),
               title: NSLocalizedString("친구에게 링크로 레시피 보내기", comment: "Roadmap item: send a recipe to a friend as a link that opens an App Clip"),
               detail: NSLocalizedString("레시피를 링크로 보내면 친구는 앱 없이 바로 열어 단계 타이머와 함께 따라 만들어요.", comment: "Roadmap item detail: recipe link opens an App Clip")),
         .init(id: "packs.stew", status: .building,
