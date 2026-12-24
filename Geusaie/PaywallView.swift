@@ -550,3 +550,19 @@ struct PlanComparisonTable: View {
         }
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    /// 페이월의 Pro 칸과 같은 말.
+    static var geusaiePro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features:
+            RecipeDB.packs.map { pack in
+                .init(icon: "square.stack.3d.up",
+                      title: String(localized: "레시피 팩 · \(pack.name): \(pack.recipes.map(\.name).joined(separator: " · "))"))
+            } + [
+                .init(icon: "sparkles", title: String(localized: "앞으로 나올 레시피 팩도 함께")),
+                .init(icon: "mic.badge.plus", title: String(localized: "Siri · 단축어로 레시피 바로 열기")),
+            ])
+    }
+}

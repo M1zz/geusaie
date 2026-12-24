@@ -69,12 +69,14 @@ struct SettingsView: View {
         Section {
             if purchases.isPro {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<GeusaieSpec> {
+                LeeoPlanLink<GeusaieSpec>(.geusaiePro) {
                     Label {
                         Text("그사이에 Pro 사용 중")
                     } icon: {
                         Image(systemName: "checkmark.seal.fill").foregroundStyle(Theme.green)
                     }
+                } plans: {
+                    PaywallView()
                 }
             } else {
                 Button {
