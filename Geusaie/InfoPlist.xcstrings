@@ -160,7 +160,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon slouží k tomu, abyste při vaření mohli slovem „další“ přejít na další krok."
+            "value" : "Mikrofon slouží k tomu, aby se při vaření dalo slovem „další“ přejít na další krok."
           }
         },
         "da" : {
@@ -238,7 +238,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofonen brukes slik at du kan si «neste» for å gå til neste trinn mens du lager mat."
+            "value" : "Mikrofonen brukes slik at du kan si «neste» for å gå til neste steg mens du lager mat."
           }
         },
         "nl" : {

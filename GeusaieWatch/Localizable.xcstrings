@@ -6,25 +6,25 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voda se vaří"
+            "value" : "Voda se ohřívá"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vandet koger"
+            "value" : "Vandet varmes op"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wasser kocht"
+            "value" : "Wasser wird erhitzt"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το νερό βράζει"
+            "value" : "Το νερό ζεσταίνεται"
           }
         },
         "en" : {
@@ -48,7 +48,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vesi kiehuu"
+            "value" : "Vesi kuumenee"
           }
         },
         "fr" : {
@@ -60,19 +60,19 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Air sedang mendidih"
+            "value" : "Air sedang dididihkan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’acqua bolle"
+            "value" : "L’acqua si scalda"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "お湯を沸かし中"
+            "value" : "お湯を沸かしています"
           }
         },
         "ko" : {
@@ -84,19 +84,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vannet koker"
+            "value" : "Varmer opp vannet"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Water kookt"
+            "value" : "Water warmt op"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Woda się gotuje"
+            "value" : "Woda się podgrzewa"
           }
         },
         "pt-BR" : {
@@ -108,13 +108,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вода закипает"
+            "value" : "Вода нагревается"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vattnet kokar"
+            "value" : "Vattnet kokas upp"
           }
         },
         "th" : {
@@ -126,7 +126,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Su kaynıyor"
+            "value" : "Su ısınıyor"
           }
         },
         "vi" : {
@@ -226,7 +226,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "麺を茹で中"
+            "value" : "麺を茹でています"
           }
         },
         "ko" : {
@@ -344,7 +344,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shows the time left on the pan that finishes first."
+            "value" : "Shows the time left on the pot that finishes first."
           }
         },
         "es" : {
@@ -392,7 +392,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser tiden som er igjen for gryta som blir ferdig først."
+            "value" : "Viser tiden som er igjen for kjelen som blir ferdig først."
           }
         },
         "nl" : {
@@ -416,13 +416,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показывает, сколько осталось кастрюле, которая будет готова первой."
+            "value" : "Показывает оставшееся время кастрюли, которая будет готова первой."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Visar hur lång tid som är kvar för kastrullen som blir klar först."
+            "value" : "Visar hur lång tid som är kvar för grytan som blir klar först."
           }
         },
         "th" : {
@@ -640,7 +640,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Την έχετε εσείς"
+            "value" : "Το κάνετε εσείς"
           }
         },
         "en" : {
@@ -664,13 +664,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olet siinä mukana"
+            "value" : "Työn alla"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vous y êtes"
+            "value" : "Entre vos mains"
           }
         },
         "id" : {
@@ -682,7 +682,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ci sei tu"
+            "value" : "Ci pensi tu"
           }
         },
         "ja" : {
@@ -718,13 +718,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Você está nela"
+            "value" : "Com você"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы за делом"
+            "value" : "Вы у плиты"
           }
         },
         "sv" : {
@@ -776,7 +776,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Čas hrnce"
+            "value" : "Časovač hrnce"
           }
         },
         "da" : {
@@ -806,7 +806,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pan Timer"
+            "value" : "Pot Timer"
           }
         },
         "es" : {
@@ -824,7 +824,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Temps de la casserole"
+            "value" : "Temps restant de la casserole"
           }
         },
         "id" : {
@@ -836,7 +836,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tempo della pentola"
+            "value" : "Timer delle pentole"
           }
         },
         "ja" : {
@@ -854,13 +854,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Grytetid"
+            "value" : "Tid igjen på kjelen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pantijd"
+            "value" : "Pantimer"
           }
         },
         "pl" : {
@@ -878,13 +878,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Время кастрюли"
+            "value" : "Таймер кастрюли"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kastrullens tid"
+            "value" : "Grytans tid"
           }
         },
         "th" : {
@@ -1032,7 +1032,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дальше"
+            "value" : "Следующий шаг"
           }
         },
         "sv" : {
@@ -1102,7 +1102,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πέρασες στο επόμενο βήμα"
+            "value" : "Περάσατε στο επόμενο βήμα"
           }
         },
         "en" : {
@@ -1138,13 +1138,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lanjut ke langkah berikutnya"
+            "value" : "Sudah lanjut ke langkah berikutnya"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passato al passo successivo"
+            "value" : "Ora sei al passo successivo"
           }
         },
         "ja" : {
@@ -1174,7 +1174,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przechodzisz do następnego kroku"
+            "value" : "Krok zakończony, czas na następny"
           }
         },
         "pt-BR" : {
@@ -1238,7 +1238,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Žádný hrnec se nevaří"
+            "value" : "Teď se v žádném hrnci nevaří"
           }
         },
         "da" : {
@@ -1262,13 +1262,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No pots on the go"
+            "value" : "No pots are running"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No pans on the go"
+            "value" : "No pots on the go"
           }
         },
         "es" : {
@@ -1316,7 +1316,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingen gryter i gang"
+            "value" : "Ingen kjeler i gang"
           }
         },
         "nl" : {
@@ -1340,19 +1340,19 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ни одна кастрюля не варится"
+            "value" : "Сейчас ничего не варится"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inga kastruller på spisen"
+            "value" : "Inga grytor på spisen"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ไม่มีหม้อที่กำลังต้ม"
+            "value" : "ไม่มีหม้อที่กำลังจับเวลาอยู่"
           }
         },
         "tr" : {
@@ -1422,7 +1422,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slice the garlic thin"
+            "value" : "Thinly slice the garlic"
           }
         },
         "es" : {
@@ -1536,7 +1536,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تقطيع الثوم شرائح رفيعة"
+            "value" : "قطّع الثوم شرائح رفيعة"
           }
         }
       }
@@ -1588,7 +1588,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paista valkosipuli öljyssä"
+            "value" : "Kuullota valkosipuli öljyssä"
           }
         },
         "fr" : {
@@ -1690,7 +1690,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تشويح الثوم بالزيت"
+            "value" : "شوّح الثوم بالزيت"
           }
         }
       }
@@ -1854,7 +1854,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Volný"
+            "value" : "Volno"
           }
         },
         "da" : {
@@ -1944,7 +1944,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wolny"
+            "value" : "Puste"
           }
         },
         "pt-BR" : {
@@ -2014,7 +2014,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sauce-pande"
+            "value" : "Sauterpande"
           }
         },
         "de" : {
@@ -2032,13 +2032,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sauce pan"
+            "value" : "Sauce skillet"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sauce pan"
+            "value" : "Sauce frying pan"
           }
         },
         "es" : {
@@ -2086,13 +2086,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saussteikepanne"
+            "value" : "Sautépanne"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sauspan"
+            "value" : "Pan voor de saus"
           }
         },
         "pl" : {
@@ -2168,7 +2168,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Begynd at lave mad på din iPhone for at se hver gryde tid tilbage her."
+            "value" : "Begynd at lave mad på din iPhone for at se hver grydes resterende tid her"
           }
         },
         "de" : {
@@ -2192,7 +2192,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start cooking on your iPhone to see each pan's time left here."
+            "value" : "Start cooking on your iPhone to see each pot's time left here."
           }
         },
         "es" : {
@@ -2240,7 +2240,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Begynn å lage mat på iPhone, så ser du tiden som er igjen for hver gryte her."
+            "value" : "Begynn å lage mat på iPhone, så ser du tiden som er igjen for hver kjele her."
           }
         },
         "nl" : {
@@ -2270,7 +2270,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Börja laga mat på iPhone så ser du hur lång tid varje kastrull har kvar här."
+            "value" : "Börja laga mat på iPhone så ser du hur lång tid varje gryta har kvar här."
           }
         },
         "th" : {
@@ -2282,7 +2282,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhone’da yemeğe başlayınca her tencerenin kalan süresi burada görünür."
+            "value" : "iPhone’da pişirmeye başlayınca her tencerenin kalan süresi burada görünür."
           }
         },
         "vi" : {
@@ -2352,7 +2352,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Marca como hecho el paso actual del plato en el iPhone y pasa al siguiente."
+            "value" : "Marca como hecho el paso actual de la receta en el iPhone y pasa al siguiente."
           }
         },
         "fi" : {
@@ -2376,7 +2376,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Segna come fatto il passo attuale del piatto su iPhone e passa al successivo."
+            "value" : "Segna come fatto il passo attuale della ricetta in corso su iPhone e passa al successivo."
           }
         },
         "ja" : {
@@ -2406,13 +2406,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oznacza bieżący krok potrawy na iPhonie jako wykonany i przechodzi do następnego."
+            "value" : "Oznacza bieżący krok dania na iPhonie jako wykonany i przechodzi do następnego."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Marca como feita a etapa atual do prato no iPhone e avança para a próxima."
+            "value" : "Marca como feita a etapa atual da receita no iPhone e avança para a próxima."
           }
         },
         "ru" : {
