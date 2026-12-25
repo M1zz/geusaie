@@ -26792,7 +26792,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uruchamiaj często robione dania prosto z ekranu początkowego."
+            "value" : "Uruchamiaj często robione dania prosto z ekranu głównego."
           }
         },
         "pt-BR" : {
@@ -36953,7 +36953,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżety na ekranie początkowym"
+            "value" : "Widżety na ekranie głównym"
           }
         },
         "pt-BR" : {
