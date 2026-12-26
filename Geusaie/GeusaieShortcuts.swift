@@ -168,6 +168,7 @@ struct GeusaieShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: StartCookIntent(),
             phrases: [
+                "\(.applicationName)에서 요리 시작해 줘",
                 "\(.applicationName) \(\.$recipe) 시작",
                 "\(.applicationName)로 \(\.$recipe) 타이머 시작",
                 "\(.applicationName) 요리 시작",
@@ -178,6 +179,7 @@ struct GeusaieShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CookTimeLeftIntent(),
             phrases: [
+                "\(.applicationName) 요리 얼마나 남았어",
                 "\(.applicationName) 남은 시간",
                 "\(.applicationName) 몇 분 남았어",
             ],
@@ -187,6 +189,7 @@ struct GeusaieShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenRecipeIntent(),
             phrases: [
+                "\(.applicationName)에서 요리 열어 줘",
                 "\(.applicationName)에서 \(\.$recipe) 만들기",
                 "\(.applicationName)로 \(\.$recipe) 요리하기",
                 "\(.applicationName)로 요리하기",
