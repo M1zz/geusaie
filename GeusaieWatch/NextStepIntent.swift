@@ -25,7 +25,7 @@ struct GeusaieWatchShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: NextStepIntent(),
-            phrases: ["\(.applicationName) 다음 단계"],
+            phrases: ["\(.applicationName) 다음 단계로 넘어가 줘", "\(.applicationName) 다음 단계"],
             shortTitle: "다음 단계",
             systemImageName: "arrow.forward.circle"
         )
