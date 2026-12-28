@@ -20,6 +20,9 @@ struct PaywallView: View {
     var highlight: GeusaieFeature?
     /// 잠긴 팩 요리를 눌러 들어왔으면 그 요리. 순서표를 미리 보여 준다.
     var preview: Recipe?
+    /// 통계에 남길 자리 이름. 같은 기능을 여러 자리에서 권할 때 가른다(완성 카드 `next_dish`, 할인 배너 `sale_banner`).
+    /// 없으면 막힌 기능 이름, 그것도 없으면 `settings`.
+    var reason: String?
 
     @State private var purchases = Purchases.shared
     @Environment(\.dismiss) private var dismiss
@@ -77,7 +80,7 @@ struct PaywallView: View {
                 }
             }
             .task {
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: reason ?? highlight?.rawValue ?? "settings"))
                 await loadPlans()
             }
         }

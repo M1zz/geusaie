@@ -115,7 +115,7 @@ struct CookView: View {
         }
         // 단축어로 열었는데 Pro 가 아니다 — 요리는 그대로 두고 그 위에 안내 (→ RecipeListView.openFromShortcut)
         .sheet(isPresented: $router.siriPaywall) { PaywallView(highlight: .siri) }
-        .sheet(isPresented: $showsPackPaywall) { PaywallView(highlight: .packs, preview: RecipeDB.packs.first?.recipes.first) }
+        .sheet(isPresented: $showsPackPaywall) { PaywallView(highlight: .packs, preview: RecipeDB.packs.first?.recipes.first, reason: "next_dish") }
         // 요리를 시작해야 듣기 시작한다 (준비 화면에서 마이크를 켤 이유가 없다)
         // 일시정지·완성 때는 끈다 — 화면이 꺼질 수 있는 상태에서 마이크가 켜져 있지 않게
         .onChange(of: session.isActive) { _, active in
