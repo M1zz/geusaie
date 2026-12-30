@@ -51,6 +51,7 @@ struct PaywallView: View {
                     legal
                 }
                 .padding(20)
+                .animation(.easeOut(duration: 0.35), value: hasAnyProduct)
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
             }
@@ -134,9 +135,12 @@ struct PaywallView: View {
             row("mic.badge.plus", "Siri · 단축어로 레시피 바로 열기")
             // 이미 Pro 면 살 것이 없다. 구독을 평생으로 바꾸는 길은 설정에 있다.
             if !purchases.isPro, hasAnyProduct {
+                // 값이 도착하면 흐릿했다가 선명해진다.
                 PlanTermPicker(term: $term, products: products)
                     .padding(.top, 4)
+                    .transition(.leeoBlur)
                 buyButton
+                    .transition(.leeoBlur)
             }
         }
     }
@@ -171,18 +175,19 @@ struct PaywallView: View {
                 if purchases.isPro { dismiss() }
             }
         } label: {
-            Group {
-                if purchases.isWorking {
-                    ProgressView().tint(Theme.onAccent)
-                } else {
-                    Text(title).font(.body.weight(.bold))
-                }
+            // 기다리는 동안 글자 자리를 지킨 채 도는 표시로 바뀐다 — 단추 높이가 흔들리지 않는다.
+            ZStack {
+                LeeoPhaseIcon(purchases.isWorking ? .loading : .idle).tint(Theme.onAccent)
+                Text(title).font(.body.weight(.bold)).opacity(purchases.isWorking ? 0 : 1)
             }
+            .animation(.easeInOut(duration: 0.2), value: purchases.isWorking)
             .frame(maxWidth: .infinity)
         }
         .buttonStyle(FilledButton(tint: Theme.terracotta))
         .disabled(purchases.isWorking || product == nil)
         .accessibilityLabel(title)
+        // 결제 · 복원이 실패하면 단추가 살짝 흔들린다 (까닭은 아래 한 줄로 이미 보인다).
+        .leeoShake(trigger: purchases.failureMessage, when: purchases.failureMessage != nil)
     }
 
     // MARK: 요금제를 못 불러왔을 때

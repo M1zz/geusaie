@@ -655,6 +655,8 @@ struct NowStrip: View {
                 )
         )
         .animation(.easeInOut(duration: 0.35), value: urgency)
+        // 늦어지는 순간 카드가 살짝 흔들려 눈을 부른다.
+        .leeoShake(trigger: urgency, when: urgency == .late)
     }
 
     /// 카드 색 = 얼마나 급한가. 색만 봐도 지금 뛰어야 하는지 알 수 있게.

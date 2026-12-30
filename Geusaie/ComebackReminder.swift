@@ -1,5 +1,6 @@
 import SwiftUI
 import UserNotifications
+import LeeoKit
 
 /// 저녁 준비할 때쯤 오늘 해 볼 요리 하나를 권하는 알림 — 기기 안에서만 예약한다(서버 없음). 무료 기능이라 요금제 게이트가 없다.
 /// 날마다 다른 요리라 앞으로 14일을 하루씩 예약한다(64개 한도 안). 권하는 요리는 지금 열 수 있는 것만(무료 요리, Pro 면 팩 요리까지).
@@ -75,6 +76,8 @@ struct ComebackReminderRows: View {
                     ComebackReminder.refresh()
                 }
             }
+            // 켜려다 권한이 막혀 도로 꺼지면 스위치가 살짝 흔들린다.
+            .leeoShake(trigger: denied, when: denied)
             .task {
                 let status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
                 denied = on && status == .denied
