@@ -95,6 +95,8 @@ struct CookView: View {
                 }
             }
         }
+        // 조명 변화 — 요리를 끝까지 마치면 화면에 따뜻한 빛이 천천히 든다
+        .leeoWarmth(session.phase == .done)
         // 앱에서 고른 크기와 기기 설정 중 큰 쪽 — 기기에서 키운 글자를 앱이 줄이지 않는다
         .dynamicTypeSize(max(typeSize, textScale.dynamic))
         .onAppear {
