@@ -48,6 +48,8 @@ struct RecipeListView: View {
                     }
                 }
             }
+            // 피사계 심도 — 설정 · Pro 안내가 뜬 동안 요리 목록이 뒤로 물러난다
+            .leeoDepth(showSettings || lockedRecipe != nil || showsGraduation)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {

@@ -89,6 +89,8 @@ struct RoadmapScreen: View {
 
     var body: some View {
         LeeoRoadmapView<GeusaieSpec>(onSuggest: { showFeedback = true })
+            // 피사계 심도 — 기능 제안 창이 뜬 동안 로드맵이 뒤로 물러난다
+            .leeoDepth(showFeedback)
             .sheet(isPresented: $showFeedback) {
                 NavigationStack {
                     LeeoFeedbackView<GeusaieSpec>(initialType: .feature)
